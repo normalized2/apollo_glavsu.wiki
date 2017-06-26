@@ -41,7 +41,9 @@ NASA никогда не проектировало LRO и LROC для съем�
 Соответственно пространственное разрешение составляет 30 см с высоты 300 км для первого и 50 см с высоты 50 км для второго в соответствии с заявленными NASA характеристиками."
 
 Например марсианский MRO выглядит так.
-![MRO HiRISE](http://upload.wikimedia.org/wikipedia/commons/2/25/MRO_HiRISE.jpg)
+<!-- ![MRO HiRISE](http://upload.wikimedia.org/wikipedia/commons/2/25/MRO_HiRISE.jpg) -->
+
+[[images/MRO_HiRISE.jpg]]
 
 Сравнивать NAC камеры и спутники ДЗЗ, все равно что сравнивать детские телескопы за 7000 рублей и дорогие телескопы за несколько миллионов.
 
@@ -51,5 +53,5 @@ NASA никогда не проектировало LRO и LROC для съем�
  - или  сомневающиеся не понимают, не знают матчасти и доказать фальсификацию по данному вопросу не получилось. То есть этакое воинствующее невежество.
 
 ### Ссылки
-http://lroc.sese.asu.edu/about/specs
-https://ru.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter
+- http://lroc.sese.asu.edu/about/specs
+- https://ru.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter
