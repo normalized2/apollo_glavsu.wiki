@@ -98,4 +98,5 @@ Q: Так почему не сделать лучше?
 - http://lroc.sese.asu.edu/about/specs
 - https://ru.wikipedia.org/wiki/Lunar_Reconnaissance_Orbiter
 - http://lroc.sese.asu.edu/files/DOCS/LROCinstrumentOverview.pdf 
+Fig. 24 Schematic overview of the WAC calibration pipeline
 - https://glav.su/forum/1/682/messages/4453621/#message4453621
