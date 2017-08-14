@@ -23,3 +23,6 @@
 Дополнительно:
 - http://lurkmore.to/Лунный_заговор
 - http://apollofacts.wikidot.com/faq
+
+
+[[Демагогия]]
