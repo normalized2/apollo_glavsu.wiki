@@ -18,3 +18,5 @@ https://glav.su/forum/1/682/messages/4416785/#message4416785
 Цвет
 
 https://forums.airbase.ru/2015/05/t58000_168--chelovek-na-lune-kakie-dokazatelstva-2.html#p3342262
+
+https://glav.su/forum/1/682/messages/4520312/#message4520312
