@@ -9,6 +9,9 @@ https://glav.su/forum/1/682/messages/4417753/#message4417753
 
 https://glav.su/forum/1/682/messages/4417528/#message4417528
 
+Собственно - это одновременно и причина и суть опровергательства - вера не подкрепленная знаниями.  
+https://glav.su/forum/1/682/messages/4520689/#message4520689
+
 
 Испытания
 
@@ -20,3 +23,28 @@ https://glav.su/forum/1/682/messages/4416785/#message4416785
 https://forums.airbase.ru/2015/05/t58000_168--chelovek-na-lune-kakie-dokazatelstva-2.html#p3342262
 
 https://glav.su/forum/1/682/messages/4520312/#message4520312
+
+https://glav.su/forum/1/682/messages/4520417/#message4520417
+
+
+Звезды:
+
+"Вы метались от ваттов к канделам и люксам, но каждый раз становилось все хуже и хуже... "  
+https://glav.su/forum/1/682/messages/4520372/#message4520372
+
+https://glav.su/forum/1/682/messages/4520049/#message4520049
+
+Научное сообщество, доказательства  
+https://glav.su/forum/1/682/messages/4520149/#message4520149  
+
+https://glav.su/forum/1/682/messages/4519923/#message4519923  
+
+https://glav.su/forum/1/682/messages/4520372/#message4520372
+
+https://glav.su/forum/1/682/messages/4519287/#message4519287
+
+https://glav.su/forum/1/682/messages/4519280/#message4519280
+
+
+Отслеживали траекторию  
+https://glav.su/forum/1/682/threads/1234482/4519626/#message4519626
