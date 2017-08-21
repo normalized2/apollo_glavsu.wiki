@@ -15,7 +15,9 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 
 Испытания
 
-https://glav.su/forum/1/682/messages/4416785/#message4416785
+https://glav.su/forum/1/682/messages/4416785/#message4416785  
+https://glav.su/forum/1/682/messages/4450732/#message4450732
+
 
 
 Цвет
