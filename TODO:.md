@@ -80,5 +80,29 @@ https://www.hq.nasa.gov/alsj/alsj-reseau.html
 http://www.skeptik.net/conspir/moonhoax.htm#crosses
 
 
+http://educationforum.ipbhost.com/topic/5911-jack-whites-aulis-apollo-hoax-investigation-a-rebuttal/?page=3&tab=comments#comment-53636
 
+<details><summary><b>Evan Burton, I contacted Hasselblad to ask, as the makers of the camera and with over 100 years of photographic experience, if they could answer the question of the reticules. They replied: </b><br/>(snapshot)</summary>
 
+Hello Mr. Burton,
+The effect you can see is caused by interference from the reseau plate. The image of the sun on the film is partly reflected and acts as a secondary strong light source. The reseau plate is a 4 mm thick glass plate and the distance between the surface facing the film and the film itself is around 0.1 mm in outer areas (less in center areas).
+
+The strong light reflected from the film is reflected again from the reseau plate surfaces. Due to glass reflection properties (total reflection at larger incidence angles), the radius of corresponding "halo" is maximum around 7-8 mm. The shadows of the two hair crosses close to the periphery of the halo are caused by two types of reflections from the reseau plate.
+
+The OK looking cross comes from two reflections in the front surface (facing the lens) and one reflection in the rear surface. The final reflex hits the hair cross at a similar angle like ordinary light and therefore the hair cross looks OK.
+
+The skew cross comes from one reflection in the front surface with the light hitting the hair cross coming at an angle not too far from the total reflection angle of around 42 degrees. Outgoing light has a large exit angle (more than 60 degrees probably) making the offset you see in the image. You can also see that the skew line looks to be pointing at the halo center, which indicates where the original light comes from.
+
+Hope that above explanation is understandable. Please come back for possible additional clarification.
+
+Best regards
+
+VICTOR HASSELBLAD AB
+
+Erland Pettersson
+
+Product Manager Camera Systems
+
+</details>
+
+This is conclusive proof that Jack is wrong.
