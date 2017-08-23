@@ -62,3 +62,13 @@ https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D1%82%D0%B8%D0%BF%D
 https://glav.su/forum/1/682/messages/3881282/#message3881282  
 
 http://forum.ixbt.com/topic.cgi?id=64:1130-114
+
+Крестики
+
+https://glav.su/forum/1/682/messages/4524702/#message4524702
+
+https://www.flickr.com/photos/projectapolloarchive/21672156762
+
+https://www.hq.nasa.gov/alsj/alsj-reseau.html
+
+https://glav.su/forum/1/682/messages/4524832/#message4524832
