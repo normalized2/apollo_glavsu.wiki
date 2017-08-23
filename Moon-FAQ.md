@@ -26,6 +26,8 @@
 
 Дополнительно:
 - http://lurkmore.to/Лунный_заговор
+- http://www.skeptik.net/conspir/moonhoax.htm
+- http://menonthemoon.narod.ru/photos_2_12.html
 - http://apollofacts.wikidot.com/faq
 
 
