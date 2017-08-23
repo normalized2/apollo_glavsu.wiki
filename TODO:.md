@@ -67,13 +67,17 @@ http://forum.ixbt.com/topic.cgi?id=64:1130-114
 
 https://glav.su/forum/1/682/messages/4524702/#message4524702
 
+AS14-66-9306
+
 https://www.flickr.com/photos/projectapolloarchive/21672156762
 
 https://www.hq.nasa.gov/alsj/alsj-reseau.html
 
 https://glav.su/forum/1/682/messages/4524832/#message4524832
 
-AS14-66-9306
+https://www.hq.nasa.gov/alsj/alsj-reseau.html
+
+http://www.skeptik.net/conspir/moonhoax.htm#crosses
 
 
 
