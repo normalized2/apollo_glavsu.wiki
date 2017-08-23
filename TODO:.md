@@ -87,7 +87,7 @@ https://www.flickr.com/photos/projectapolloarchive/21672156762/sizes/o/
 
 В срезе примерно так представляю
 
-[[images/crosses.svg]]
+[[images/crosses.jpg]]
 
 Только там O все таки не плоское и переотражение (большое гало от солнца) сложнее
 
