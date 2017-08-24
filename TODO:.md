@@ -18,6 +18,8 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 https://glav.su/forum/1/682/messages/4416785/#message4416785  
 https://glav.su/forum/1/682/messages/4450732/#message4450732
 
+https://glav.su/forum/1/682/messages/4002316/#message4002316  
+https://glav.su/forum/1/682/messages/3941418/#message3941418  (вторая косм скорость)  
 
 
 Цвет
@@ -106,3 +108,13 @@ Product Manager Camera Systems
 </details>
 
 This is conclusive proof that Jack is wrong.
+
+
+Кратер
+
+https://glav.su/forum/1/682/messages/3903786/#message3903786
+
+
+Тест грунта
+
+https://glav.su/forum/1/682/messages/3916803/#message3916803
