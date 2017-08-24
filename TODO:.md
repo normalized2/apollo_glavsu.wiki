@@ -37,6 +37,9 @@ http://epizodsspace.airbase.ru/bibl/america/1969/152/a-8.html
 «Техника-молодежи» 1969 г №6  
 http://epizodsspace.airbase.ru/bibl/tm/1969/6/apollon.html
 
+http://www.forumknig.ru/bookinfo/18_34_71/1/454/
+
+
 Звезды:
 
 "Вы метались от ваттов к канделам и люксам, но каждый раз становилось все хуже и хуже... "  
