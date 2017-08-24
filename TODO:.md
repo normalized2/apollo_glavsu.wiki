@@ -31,6 +31,12 @@ https://glav.su/forum/1/682/messages/4520312/#message4520312
 https://glav.su/forum/1/682/messages/4520417/#message4520417
 
 
+В просторы Вселенной (полет "Аполлона-8") «Америка» 1969 г. июнь (№152)
+http://epizodsspace.airbase.ru/bibl/america/1969/152/a-8.html
+
+«Техника-молодежи» 1969 г №6  
+http://epizodsspace.airbase.ru/bibl/tm/1969/6/apollon.html
+
 Звезды:
 
 "Вы метались от ваттов к канделам и люксам, но каждый раз становилось все хуже и хуже... "  
