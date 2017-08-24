@@ -37,7 +37,13 @@ http://epizodsspace.airbase.ru/bibl/america/1969/152/a-8.html
 «Техника-молодежи» 1969 г №6  
 http://epizodsspace.airbase.ru/bibl/tm/1969/6/apollon.html
 
-http://www.forumknig.ru/bookinfo/18_34_71/1/454/
+http://zhurnalko.net/=nauka-i-tehnika/tehnika-molodezhi/1969-06--num36
+
+
+Плоскоземщики
+
+«И всё-таки она плоская!» «Вокруг света» 1969 г №5 в djvu - 25 кб
+http://zhurnalko.net/=travel/vokrug-sveta/1969-05--num75
 
 
 Звезды:
