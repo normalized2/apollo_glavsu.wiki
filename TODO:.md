@@ -33,6 +33,27 @@ https://glav.su/forum/1/682/messages/3916803/#message3916803
 И список литературы и матчасть, и как измеряли (в конце сообщения)  
 https://glav.su/forum/1/682/messages/4452291/#message4452291
 
+
+https://glav.su/forum/1/682/messages/4432812/#message4432812
+
+https://glav.su/forum/1/682/messages/4436138/#message4436138
+
+https://glav.su/forum/1/682/messages/4434393/#message4434393
+
+https://glav.su/forum/1/682/messages/4432812/#message4432812
+
+https://glav.su/forum/1/682/messages/4418319/#message4418319
+
+https://glav.su/forum/1/682/messages/4417867/#message4417867
+
+https://glav.su/forum/1/682/messages/4416785/#message4416785  
+
+Science Training History of the Apollo Astronauts  
+https://www.hq.nasa.gov/alsj/PhinneySP-2015-626.pdf
+
+MAN'S CAPABILITY FOR SELF- LOCOMOTION ON THE MOON  
+https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19690026893.pdf
+
 ### Цвет
 
 https://forums.airbase.ru/2015/05/t58000_168--chelovek-na-lune-kakie-dokazatelstva-2.html#p3342262
