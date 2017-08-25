@@ -9,7 +9,7 @@ https://glav.su/forum/1/682/messages/4417753/#message4417753
 
 https://glav.su/forum/1/682/messages/4417528/#message4417528
 
-Собственно - это одновременно и причина и суть опровергательства - вера не подкрепленная знаниями.  
+Собственно - это одновременно и причина и суть опровергательства - вера не подкрепленная знаниями.   
 https://glav.su/forum/1/682/messages/4520689/#message4520689
 
 
@@ -24,13 +24,13 @@ https://glav.su/forum/1/682/messages/3941418/#message3941418  (вторая ко
 Статья о лунной программе США опубликована 1 июля 1968 года в американском Forbes  
 http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy-modul-v-15-raz-dorozhe-zolota-s-takim?utm_source=rambler_news&utm_medium=partners11
 
-##### Тест грунта, сила трения
+##### Тест грунта, сила трения  
 
 Ответ Салюта7
-https://glav.su/forum/1/682/messages/3916803/#message3916803
+https://glav.su/forum/1/682/messages/3916803/#message3916803  
 
 
-И список литературы и матчасть, и как измеряли (в конце сообщения)
+И список литературы и матчасть, и как измеряли (в конце сообщения)  
 https://glav.su/forum/1/682/messages/4452291/#message4452291
 
 ### Цвет
