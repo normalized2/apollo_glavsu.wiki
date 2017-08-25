@@ -26,12 +26,11 @@ http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy
 
 ##### Тест грунта, сила трения  
 
-Ответ Салюта7
-https://glav.su/forum/1/682/messages/3916803/#message3916803  
-
-
-И список литературы и матчасть, и как измеряли (в конце сообщения)  
+Ответ Салюта7  
 https://glav.su/forum/1/682/messages/4452291/#message4452291
+ 
+И список литературы и матчасть, и как измеряли (в конце сообщения)  
+https://glav.su/forum/1/682/messages/3916803/#message3916803
 
 
 https://glav.su/forum/1/682/messages/4432812/#message4432812
