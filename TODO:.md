@@ -24,9 +24,14 @@ https://glav.su/forum/1/682/messages/3941418/#message3941418  (вторая ко
 Статья о лунной программе США опубликована 1 июля 1968 года в американском Forbes  
 http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy-modul-v-15-raz-dorozhe-zolota-s-takim?utm_source=rambler_news&utm_medium=partners11
 
-##### Тест грунта
+##### Тест грунта, сила трения
 
+Ответ Салюта7
 https://glav.su/forum/1/682/messages/3916803/#message3916803
+
+
+И список литературы и матчасть, и как измеряли (в конце сообщения)
+https://glav.su/forum/1/682/messages/4452291/#message4452291
 
 ### Цвет
 
