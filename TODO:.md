@@ -21,6 +21,8 @@ https://glav.su/forum/1/682/messages/4450732/#message4450732
 https://glav.su/forum/1/682/messages/4002316/#message4002316  
 https://glav.su/forum/1/682/messages/3941418/#message3941418  (вторая косм скорость)  
 
+Статья о лунной программе США опубликована 1 июля 1968 года в американском Forbes  
+http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy-modul-v-15-raz-dorozhe-zolota-s-takim?utm_source=rambler_news&utm_medium=partners11
 
 Цвет
 
