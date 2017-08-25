@@ -74,7 +74,8 @@ https://glav.su/forum/1/682/messages/4519280/#message4519280
 
 
 ### Отслеживали траекторию  
-https://glav.su/forum/1/682/threads/1234482/4519626/#message4519626
+
+https://glav.su/forum/1/682/messages/4519626/#message4519626
 
 ### Почему-сейчас-не-летают
 
