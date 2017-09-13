@@ -15,7 +15,7 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 LM посадка испытание  
 https://glav.su/forum/1/682/messages/4530739/#message4530739
 
-### Испытания, тестирование
+### Испытания, тестирование, тренажеры
 
 https://glav.su/forum/1/682/messages/4416785/#message4416785  
 https://glav.su/forum/1/682/messages/4450732/#message4450732
@@ -25,6 +25,11 @@ https://glav.su/forum/1/682/messages/3941418/#message3941418  (вторая ко
 
 Статья о лунной программе США опубликована 1 июля 1968 года в американском Forbes  
 http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy-modul-v-15-raz-dorozhe-zolota-s-takim?utm_source=rambler_news&utm_medium=partners11
+
+
+https://glav.su/forum/1/682/messages/4552507/#message4552507
+
+<a href="Прыжки#Высокие-прыжки">Прыжки</a>
 
 ##### Тест грунта, сила трения  
 
