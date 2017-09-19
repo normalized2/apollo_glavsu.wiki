@@ -195,6 +195,13 @@ Product Manager Camera Systems
 This is conclusive proof that Jack is wrong.
 
 
+### Синие дефекты на пленке
+
+https://dorkmission.blogspot.ru/2012/07/briefing-for-mike-blue-flares-in-lunar.html
+
+https://glav.su/forum/1/682/messages/4560050/#message4560050
+
+
 ### Кратер
 
 https://glav.su/forum/1/682/messages/3903786/#message3903786
