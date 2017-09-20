@@ -197,10 +197,29 @@ This is conclusive proof that Jack is wrong.
 
 ### Синие дефекты на пленке
 
+AS14-66-9286
+AS14-66-9290
+AS14-66-9295
+AS14-66-9301
+
 https://dorkmission.blogspot.ru/2012/07/briefing-for-mike-blue-flares-in-lunar.html
 
 https://glav.su/forum/1/682/messages/4560050/#message4560050
 
+
+### Коллаж  
+
+Первоначальный коллаж был сделан в 2002 году, что видна из подписи к фотографии.на http://ligaspace.my1.ru/load/4-1-0-197 unar Module "Eagle" composite by Ed Hengeveld, [AS11-40-5863-69](http://www.hq.nasa.gov/office/pao/History/alsj/a11/AS11-40-5863-69.jpg), last modified  18-April-2002.
+Проверяется по ссылки http://web.archive.org/web/20030826234244/http://www.hq.nasa.gov/office/pao/History/alsj/a11/AS11-40-5863-69.jpg
+
+Все изображения с двойными номерами это составные изображения  
+http://intpicture.com/wp-content/uploads/2011/09/Capture4.jpg  
+На исходных снимках нет и Солнца, его сделали в фотошопе. Когда в фотошопе делаешь источник освещения можно сделать чтобы и него были и лучи и блики.
+
+В районе лестницы именно такие блики.
+
+
+[link](https://glav.su/forum/1/682/messages/4560196/#message4560196)
 
 ### Кратер
 
