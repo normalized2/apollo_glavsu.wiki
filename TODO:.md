@@ -86,6 +86,9 @@ http://zhurnalko.net/=travel/vokrug-sveta/1969-05--num75
 Колдуны  
 http://zhurnalko.net/=travel/vokrug-sveta/1968-05--num57
 
+Шах и мат  
+https://cdn.jpg.wtf/futurico/49/5b/1506149944-495bb8213a500c333c98259fa87946fa.jpeg?w=600
+
 ### Звезды:
 
 "Вы метались от ваттов к канделам и люксам, но каждый раз становилось все хуже и хуже... "  
