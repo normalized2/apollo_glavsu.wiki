@@ -300,3 +300,7 @@ A:
 
 https://www.popsci.com/why-did-nasa-still-use-pure-oxygen-after-apollo-1-fire 
 [link](https://glav.su/forum/1/682/messages/4572323/#message4572323)
+
+### Скотч
+
+http://forum.ixbt.com/topic.cgi?id=64:4173:1037#1037
