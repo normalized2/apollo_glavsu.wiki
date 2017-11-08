@@ -40,5 +40,8 @@
 - http://menonthemoon.narod.ru/photos_2_12.html
 - http://apollofacts.wikidot.com/faq
 
+Тематическое моделирование
+- https://normalized2.github.io/moon/index.html#/model
+
 
 [[Демагогия]]
