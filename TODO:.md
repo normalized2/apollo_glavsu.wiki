@@ -77,6 +77,8 @@ http://epizodsspace.airbase.ru/bibl/tm/1969/6/apollon.html
 
 http://zhurnalko.net/=nauka-i-tehnika/tehnika-molodezhi/1969-06--num36
 
+Vick примеры фото  
+https://glav.su/forum/1/682/messages/4627635/#message4627635
 
 ### Плоскоземщики
 
