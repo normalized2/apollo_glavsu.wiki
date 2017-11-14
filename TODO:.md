@@ -105,12 +105,25 @@ https://glav.su/forum/1/682/messages/4631278/#message4631278
 
 Видите на первом кадре голубенькую раму окна? А что стало с этой голубизной на втором кадре? И небушко потемнело и цвета свои поменяло. 
 Так что увы - не должны никому кадры на одном руллоне ни колористически, ни по освещённости. ни по контрастности быть "одинаковыми". И даже на одном видосике, снятом одним безостановочным планом
-
 </details>
 
 https://ru.wikipedia.org/wiki/Баланс_контрастности  
 https://ru.wikipedia.org/wiki/Баланс_белого_цвета  
 https://en.wikipedia.org/wiki/Color_balance  
+
+Процесс сканирования
+
+<details>
+
+https://www.hq.nasa.gov/alsj/a11/images11.html  
+
+ "Many of the scans of photos taken during the missions were done from the original film. These scans are being done by NASA Johnson, with some post-processing by Kipp Teague. The film is scanned at 4096 x 4096 pixels per image. (See a discussion from Arizona State University about the scanning process.) Kipp reduced each digital image to approximately 2350 x 2350 pixels (equivalent to 300 dpi) and did minor adjustments of levels to ensure that (1) brightly lit areas of lunar soil were neutral grey, (2) objects with known colors (such as the CDR stripes or the LCRU blankets) looked right, and (3) information in bright or dark areas was not lost. These images from original film are indicated by the notation 'OF300' in the image description. In each case, a 900 x 900 pixel version is also provided."
+
+Перевод: "Множество сканов фотографий, сделанных во время миссий, были сделаны с оригинальной плёнки. Эти сканы были выполнены НАСА Johnson [Johnson Space Center, видимо - Alexxey], с некоторой последующей обработкой Кипа Тига. Плёнка сканировалась в разрешении 4096 х 4096 пикселей. (См обсуждение из Университета штата Аризона о процессе сканирования.) Кип уменьшал каждое цифровое изображение до приблизительно 2350 х 2350 пикселей (эквивалент 300 точек на дюйм), и делал некоторую подгонку уровней с тем расчётом, чтобы: а) ярко освещенные участки лунного грунта стали нейтрально серыми; б) объекты с известными цветами (такие как нашивки командира миссии или шпаргалки астронавтов) выглядели правильно; в) информация, содержащаяся в светлых и темных участках не была потеряна. Бла-бла-бла."
+
+- http://apollo.sese.asu.edu/ABOUT_SCANS/index.html
+</details>
+
 
 ### Плоскоземщики
 
