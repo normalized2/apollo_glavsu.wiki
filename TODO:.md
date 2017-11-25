@@ -358,5 +358,7 @@ Apollo Service Module thruster (RSC) quad
 
 http://image.sciencesource.com/preview/SN2497-Apollo-Service-Module-thruster-quad.jpg
 
+The document [Apollo Experience Report - Command and Service Module Reaction Control Systems](http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19730017174_1973017174.pdf) (PDF) gives a very good insight into the engineering tests carried out on both the CM and SM RCS systems. It shows the extent of the testing that was done to ensure these systems would operate in both the ascent to orbit and space.
+
 http://www.collectspace.com/ubb/Forum29/HTML/000693.html
 http://www.collectspace.com/ubb/Forum29/HTML/001319.html
