@@ -351,3 +351,12 @@ https://www.popsci.com/why-did-nasa-still-use-pure-oxygen-after-apollo-1-fire
 ### Скотч
 
 http://forum.ixbt.com/topic.cgi?id=64:4173:1037#1037
+
+###  Двигатели системы ориентации Служебного модуля без обтекателя, разве их не должно сдуть?
+
+Apollo Service Module thruster (RSC) quad
+
+http://image.sciencesource.com/preview/SN2497-Apollo-Service-Module-thruster-quad.jpg
+
+http://www.collectspace.com/ubb/Forum29/HTML/000693.html
+http://www.collectspace.com/ubb/Forum29/HTML/001319.html
