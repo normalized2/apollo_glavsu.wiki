@@ -392,3 +392,8 @@ The document [Apollo Experience Report - Command and Service Module Reaction Con
 
 http://www.collectspace.com/ubb/Forum29/HTML/000693.html
 http://www.collectspace.com/ubb/Forum29/HTML/001319.html
+
+
+# Ракетчик Лебедев.
+
+http://forums.airbase.ru/2013/02/t58000_158--chelovek-na-lune-kakie-dokazatelstva-2.html#p2817309
