@@ -405,6 +405,9 @@ http://www.quantum-electron.ru/pdfrus/fullt/2003/1/2363.pdf
 
 https://ru.wikipedia.org/wiki/Лазерная_локация_Луны
 
+Lunar Laser Ranging & Tests of General Relativity  
+http://astrometric.sai.msu.ru/1mas_02Turyshev.pdf
+
 [link](https://glav.su/forum/1/682/messages/4672283/#message4672283)
 
 
