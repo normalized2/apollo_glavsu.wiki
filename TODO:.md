@@ -397,3 +397,14 @@ http://www.collectspace.com/ubb/Forum29/HTML/001319.html
 # Ракетчик Лебедев.
 
 http://forums.airbase.ru/2013/02/t58000_158--chelovek-na-lune-kakie-dokazatelstva-2.html#p2817309
+
+# Лазерная локация Луны
+
+Ю.Л. Кокурин "Лазерная  Локация Луны. 40 лет исследований", 2003  
+http://www.quantum-electron.ru/pdfrus/fullt/2003/1/2363.pdf
+
+https://ru.wikipedia.org/wiki/Лазерная_локация_Луны
+
+[link](https://glav.su/forum/1/682/messages/4672283/#message4672283)
+
+
