@@ -410,4 +410,6 @@ http://astrometric.sai.msu.ru/1mas_02Turyshev.pdf
 
 [link](https://glav.su/forum/1/682/messages/4672283/#message4672283)
 
+http://forums.airbase.ru/2010/05/t69685--chyornyj-lunokhod-vmesto-belosnezhnogo-rovera.html#p2158964  
+http://forums.airbase.ru/2015/06/t87916--lazernaya-lokatsiya-luny-40-let-nasennichestva.html  
 
