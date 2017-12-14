@@ -1,3 +1,4 @@
+
 ### LRO
 
 https://glav.su/forum/1/682/messages/4513040/#message4513040
@@ -413,3 +414,9 @@ http://astrometric.sai.msu.ru/1mas_02Turyshev.pdf
 http://forums.airbase.ru/2010/05/t69685--chyornyj-lunokhod-vmesto-belosnezhnogo-rovera.html#p2158964  
 http://forums.airbase.ru/2015/06/t87916--lazernaya-lokatsiya-luny-40-let-nasennichestva.html  
 
+аргументация скептиков:
+
+Насенник на ixbt  
+http://forum.ixbt.com/topic.cgi?id=64:3583:3084#3084  
+
+[Большой форум: Лазерная локация Луны ](http://www.bolshoyforum.com/wiki/%D0%9B%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%9B%D1%83%D0%BD%D1%8B)
