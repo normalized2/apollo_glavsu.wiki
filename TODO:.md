@@ -283,6 +283,14 @@ http://intpicture.com/wp-content/uploads/2011/09/Capture4.jpg
 
 https://glav.su/forum/1/682/messages/3903786/#message3903786
 
+Многие знают, какие первые слова сказал Армстронг ступив на поверхность Луны.
+https://www.hq.nasa.gov/alsj/a11/a11.step.html#1092414
+
+
+http://www.skeptik.net/conspir/moonhoax.htm#dust
+
+Свойства грунта
+https://glav.su/forum/1/682/messages/3916803/#message3916803
 
 ### Расчет температур
 
