@@ -292,6 +292,21 @@ http://www.skeptik.net/conspir/moonhoax.htm#dust
 Свойства грунта
 https://glav.su/forum/1/682/messages/3916803/#message3916803
 
+https://space.stackexchange.com/questions/1483/how-was-dust-mitigation-addressed-during-the-apollo-program
+
+Robert A. Braeunig 
+http://web-arhive.ru/view?url=http%3A%2F%2Fwww.braeunig.us%2Fapollo%2FVABraddose.htm&time=20170116143052&f=1
+
+
+https://space.stackexchange.com/questions/1691/why-didnt-the-apollo-11-lander-blow-the-dust-away-or-why-does-it-look-like-it
+
+Приземление A17
+https://www.youtube.com/watch?v=EQ6jxf6hffg&feature=youtu.be&t=22900
+
+A12  (snowman)
+https://youtu.be/kFSa6vUix70?t=620
+
+
 ### Расчет температур
 
 Расчет эффективной температуры   
