@@ -81,6 +81,9 @@ http://zhurnalko.net/=nauka-i-tehnika/tehnika-molodezhi/1969-06--num36
 Vick примеры фото  
 https://glav.su/forum/1/682/messages/4627635/#message4627635
 
+Асфальт  
+https://glav.su/forum/1/682/messages/4677238/#message4677238
+
 вопрос на засыпку- какого цвета кошка?  
 http://animalsfoto.com/photo/d0/d0a83bf06c842c92c05019701965541a.jpg
 
