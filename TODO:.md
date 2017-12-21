@@ -484,3 +484,50 @@ http://forum.ixbt.com/topic.cgi?id=64:3583:3084#3084
 http://www.currentscience.ac.in/Downloads/article_id_097_05_0630_0631_0.pdf
 
 http://global.jaxa.jp/press/2008/05/20080520_kaguya_e.html
+
+
+### Reentry
+http://nassp.sourceforge.net/wiki/Entry_Monitoring_System
+
+
+
+
+До Аполлона 11, из серии КА Аполлон три раза входили со второй космической скоростью.  
+https://en.wikipedia.org/wiki/Apollo_4 (беспилотный. Сначала все хорошо просчитали, потом испытали и выводы сделали.)   
+https://en.wikipedia.org/wiki/Apollo_8 Облет вокруг Луны  
+https://en.wikipedia.org/wiki/Apollo_10 Облет вокруг Луны  
+
+Тут подробней. С формулами и измерениями. расчетными температурами и которые реально измеренные, сколько тепловой защиты проело теоретически сколько по измерениям, перегрузки:
+
+Hillje, Ernest R., "Entry Aerodynamics at Lunar Return Conditions Obtained from the Flight of Apollo 4 (AS-501)," NASA TN D-5399, (1969).  
+http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19690029435_1969029435.pdf
+
+Apollo 8 Mission Report  
+history.nasa.gov/ap08fj/pdf/a08-missionreport.pdf
+
+APOLLO 10 MISSION REPORT AUGUST 1969  
+https://www.hq.nasa.gov/alsj/a410/A10_MissionReport.pdf
+
+Итоги науки и техники из серии Ракетостроение, том 3, «Пилотируемые полеты на Луну, конструкция и характеристики Saturn V Apollo» ВИНИТИ АН СССР в 1969—1972 гг. 
+Земные параметры попадания
+Методика расчета траектории возвращения  
+http://coollib.com/b/60588/read#t82
+
+Д/ф (на русском).  
+Моделирование входа в атмосферу по программе Аполлон / Apollo Re-entry Simulation
+https://www.youtube.com/watch?v=LdUAMJkN2GQ
+
+Рекомендую начать с него. Там на примере тренажера (американцы же тупые, сильно готовятся) показано: Траектории, ее изгибы, всякие особенности, вычисление точки приземления, закрутка, центр тяжести.
+
+Project Fire II (два эксперимента 1965 года входа со второй космической скоростью.)  
+http://dis.podelise.ru/pars_docs/diser_refs/14/13504/13504-15_1.png
+
+- обтекания гиперзвуковым потоком совершенного газа различных
+конфигураций спускаемых космических аппаратов (Fire II, MSL,
+летательного аппарата сегментально-конической формы);
+- аэротермодинамики гиперзвукового летательного аппарата сложной
+конфигурации (Х-43)
+
+"Вычислительные модели гиперзвукового обтекания тел сложной формы"  
+http://www.ipmnet.ru/files/dis s/2011/Zheleznyakova.pdf  
+http://dis.podelise.ru/text/in dex-13504.html  
