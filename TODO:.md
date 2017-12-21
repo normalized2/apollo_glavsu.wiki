@@ -535,6 +535,8 @@ http://dis.podelise.ru/text/in dex-13504.html
 Карта мест посадок  
 https://upload.wikimedia.org/wikipedia/commons/f/fa/Splashdown_2.png
 
+Опекания разныз форм
+https://3.bp.blogspot.com/--ZDN6jGtxuM/UeNF55CodZI/AAAAAAAAAsE/UAZYyxLtUHE/s640/776px-Shadowgraph_Images_of_Re-entry_Vehicles_-_GPN-2000-001938.jpg
 
 Обгорание  
 До  
