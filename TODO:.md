@@ -554,5 +554,8 @@ https://pp.userapi.com/c638723/v638723667/4a318/-WvwdDwLIGo.jpg
 Союзы  
 https://c2.staticflickr.com/6/5802/30432600360_32e7b67230_c.jpg
 
+Chang'e 5-T1  
+https://dailytechinfo.org/uploads/images13/20141102_1_1.jpg
+
 > Как при высоких скоростях и температурах может повлиять форма спускаемого аппарата?  
 https://ic.pics.livejournal.com/vakhnenko/12830626/1219704/1219704_original.jpg  
