@@ -480,10 +480,17 @@ http://forum.ixbt.com/topic.cgi?id=64:3583:3084#3084
 [Большой форум: Лазерная локация Луны ](http://www.bolshoyforum.com/wiki/%D0%9B%D0%B0%D0%B7%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%9B%D1%83%D0%BD%D1%8B)
 
 
-### Индусы, Японцы
+### Индусы, Японцы, Китайцы
+
+https://zelenyikot.livejournal.com/123957.html?thread=36510517#t36510517
+
 http://www.currentscience.ac.in/Downloads/article_id_097_05_0630_0631_0.pdf
 
 http://global.jaxa.jp/press/2008/05/20080520_kaguya_e.html
+
+The scientists also spotted traces of the previous Apollo mission in the images, said Yan Jun, chief application scientist for China's lunar exploration project.
+
+https://web.archive.org/web/20130527201104/http://news.xinhuanet.com/english/sci/2012-02/06/c_131393210.htm
 
 
 ### Reentry
