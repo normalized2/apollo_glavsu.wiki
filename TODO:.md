@@ -503,7 +503,7 @@ Hillje, Ernest R., "Entry Aerodynamics at Lunar Return Conditions Obtained from 
 http://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19690029435_1969029435.pdf
 
 Apollo 8 Mission Report  
-history.nasa.gov/ap08fj/pdf/a08-missionreport.pdf
+http://history.nasa.gov/ap08fj/pdf/a08-missionreport.pdf
 
 APOLLO 10 MISSION REPORT AUGUST 1969  
 https://www.hq.nasa.gov/alsj/a410/A10_MissionReport.pdf
@@ -531,3 +531,28 @@ http://dis.podelise.ru/pars_docs/diser_refs/14/13504/13504-15_1.png
 "Вычислительные модели гиперзвукового обтекания тел сложной формы"  
 http://www.ipmnet.ru/files/dis s/2011/Zheleznyakova.pdf  
 http://dis.podelise.ru/text/in dex-13504.html  
+
+Карта мест посадок  
+https://upload.wikimedia.org/wikipedia/commons/f/fa/Splashdown_2.png
+
+
+Обгорание  
+До  
+http://ribalych.ru/wp-content/uploads/2015/10/fotografii-programmy-apollon_110.jpg
+После  
+https://cs8.pikabu.ru/post_img/big/2017/03/07/6/148888069211655709.jpg
+https://qph.ec.quoracdn.net/main-qimg-ed0bce4f72d7dd7e39001c45f81366f9.webp  
+
+Я спрашивал о конусе, а не о дне. Конус тоже должен был нагреться? На конусе её не было?
+вот мы и докопались до истины. Вы даже не знаете что такое абляционная защита, для чего она нужна и где она расположена. А пытаетесь что-то утверждать. Печальное зрелище.
+"На конусе её не было?" — внезапно нет! Она там не нужна. Так что и обгореть на конусе ничего не могло в принципе!
+
+Это тепловакуумная изоляция. На капсуле Гагарина она тоже сохранилась "не боковинах".    
+https://zelenyikot.livejournal.com/123957.html?thread=36221493#t36221493  
+https://pp.userapi.com/c638723/v638723667/4a318/-WvwdDwLIGo.jpg  
+
+Союзы  
+https://c2.staticflickr.com/6/5802/30432600360_32e7b67230_c.jpg
+
+> Как при высоких скоростях и температурах может повлиять форма спускаемого аппарата?  
+https://ic.pics.livejournal.com/vakhnenko/12830626/1219704/1219704_original.jpg  
