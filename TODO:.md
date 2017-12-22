@@ -30,6 +30,10 @@ http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy
 Модель Луны:  
 https://glav.su/forum/1/682/messages/4552507/#message4552507
 
+Technik	 
+https://glav.su/forum/1/682/messages/4682188/#message4682188
+
+
 <a href="Прыжки#Высокие-прыжки">Прыжки</a>
 
 ##### Тест грунта, сила трения  
@@ -568,3 +572,12 @@ https://dailytechinfo.org/uploads/images13/20141102_1_1.jpg
 
 > Как при высоких скоростях и температурах может повлиять форма спускаемого аппарата?  
 https://ic.pics.livejournal.com/vakhnenko/12830626/1219704/1219704_original.jpg  
+
+
+### Ровер
+
+пыль из под колес
+
+https://zelenyikot.livejournal.com/123957.html?thread=36763189#t36763189
+
+https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
