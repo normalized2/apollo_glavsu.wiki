@@ -585,3 +585,12 @@ https://ic.pics.livejournal.com/vakhnenko/12830626/1219704/1219704_original.jpg
 https://zelenyikot.livejournal.com/123957.html?thread=36763189#t36763189
 
 https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
+
+### Взлетная ступень
+
+https://glav.su/forum/1/682/messages/4405049/#message4405049
+
+![](https://j.gifs.com/JZp31D.gif)  
+https://j.gifs.com/JZp31D.gif  
+https://j.gifs.com/KOq3kz.gif  
+https://j.gifs.com/nZywVD.gif  
