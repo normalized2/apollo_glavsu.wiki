@@ -588,6 +588,8 @@ https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
 
 ### Взлетная ступень
 
+https://youtu.be/K9GmVB-jvKg?t=4806
+
 https://glav.su/forum/1/682/messages/4405049/#message4405049
 
 ![](https://j.gifs.com/JZp31D.gif)  
