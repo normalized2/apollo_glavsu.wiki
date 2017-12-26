@@ -586,6 +586,11 @@ https://zelenyikot.livejournal.com/123957.html?thread=36763189#t36763189
 
 https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
 
+
+испытания
+
+https://glav.su/forum/1/682/messages/4687291/#message4687291
+
 ### Взлетная ступень
 
 https://youtu.be/K9GmVB-jvKg?t=4806
