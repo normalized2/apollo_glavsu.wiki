@@ -588,6 +588,9 @@ https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
 https://zelenyikot.livejournal.com/123957.html?thread=36717877#t36717877  
 https://ic.pics.livejournal.com/zelenyikot/65139567/977717/977717_600.gif
 
+Lunar Rover (LRV) on the Moon - Apollo 16 - HD Video Stabilized  
+https://www.youtube.com/watch?v=5cKpzp358F4
+
 испытания
 
 https://glav.su/forum/1/682/messages/4687291/#message4687291
