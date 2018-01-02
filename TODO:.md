@@ -582,10 +582,11 @@ https://ic.pics.livejournal.com/vakhnenko/12830626/1219704/1219704_original.jpg
 
 пыль из под колес
 
-https://zelenyikot.livejournal.com/123957.html?thread=36763189#t36763189
-
+https://zelenyikot.livejournal.com/123957.html?thread=36763189#t36763189  
 https://ic.pics.livejournal.com/zelenyikot/65139567/978711/978711_original.gif
 
+https://zelenyikot.livejournal.com/123957.html?thread=36717877#t36717877  
+https://ic.pics.livejournal.com/zelenyikot/65139567/977717/977717_600.gif
 
 испытания
 
