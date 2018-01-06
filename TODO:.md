@@ -591,9 +591,18 @@ https://ic.pics.livejournal.com/zelenyikot/65139567/977717/977717_600.gif
 Lunar Rover (LRV) on the Moon - Apollo 16 - HD Video Stabilized  
 https://www.youtube.com/watch?v=5cKpzp358F4
 
-испытания
+испытания (см. также "испытания" выше. сообщения Кот Мудраго)
 
+Техник  
 https://glav.su/forum/1/682/messages/4687291/#message4687291
+
+
+Техник  
+https://glav.su/forum/1/3216/messages/4700344/#message4700344  
+Здесь показаны экспонаты вашингтонского аэрокосмического музея (Смитсониан) по роверу. Легко видеть, что через такую сетку не то что реголитовая пыль свободно высыплется, но и вполне себе крупный песок (по поводу чего в близлежащем дурдоме крупно переживали).  
+https://airandspace.si.edu/collection-objects/wheel-lunar-rover  
+
+
 
 ### Взлетная ступень
 
