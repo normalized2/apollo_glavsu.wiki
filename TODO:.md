@@ -161,6 +161,9 @@ https://imgprx.livejournal.net/907d8aec56379a701e26a709c9cf544305316ee7/jThtCCLn
 https://imgprx.livejournal.net/3fd88a10a7f9d9baafdbc2ef6137f4a7f32a11ff/jThtCCLnuzRIXb8YyMvt5y3vnFZ2smtvaLrm3ZAFJ4PY--FDB2usW8BRBv0Vgxql0Q-L8X5V5FFubiAIn2epCqksCWSjozdPxt7l1Nbe0xlfO-Op9eBY-HMVRfnZVNbJ8Y1KhITUSueCvmqHMXdo2zbzxUVOHuaxc7lepBcL8kghvH2-TzIJutkDaqsi63GrsomQLkBq8sNKYbH37gXaoxuvIWmMn5DRecgFB_2gEoxqFOaS3Os7baU5iNUz9JnQ8_LOXbQXyMH7AFvBLTornF1Ww-MGl_IQsOr6oznlSzQ
 
 
+Шкуратов Ю. Г. Луна далекая и близкая – Харьков: ХНУ, 2006   
+http://ru.astron.kharkov.ua/library/books/Shkuratov_Moon_near_far_2.pdf
+
 ### Плоскоземщики
 
 «И всё-таки она плоская!» «Вокруг света» 1969 г №5 в djvu - 25 кб
