@@ -147,7 +147,15 @@ Alexxey (Слова Лоувелла)
 https://glav.su/forum/1/682/messages/4679015/#message4679015
 
 
-Цвет на зайце:
+Шкуратов Ю. Г. Луна далекая и близкая – Харьков: ХНУ, 2006   
+http://ru.astron.kharkov.ua/library/books/Shkuratov_Moon_near_far_2.pdf
+Со страницы 160 "3.2. Спектрофотометрия и колориметри" 
+(уж как они намучилась с фотопленками на Земле при передаче и проявке незначительных оттенков, кстати. И даже как меняется отраженный спектр от угла наблюдения)
+"3.1 Фотометрия"  и "3.1 Поляриметрия" тоже интересны. Впрочем как и другие разделы ("Результаты и уроки экспедиций «Аполлон»")
+
+
+
+##### Цвет на зайце:
 
 https://zelenyikot.livejournal.com/123957.html?thread=36708405#t36708405
 
@@ -160,9 +168,25 @@ https://imgprx.livejournal.net/907d8aec56379a701e26a709c9cf544305316ee7/jThtCCLn
 Китайские цветные снимки Луны другие:
 https://imgprx.livejournal.net/3fd88a10a7f9d9baafdbc2ef6137f4a7f32a11ff/jThtCCLnuzRIXb8YyMvt5y3vnFZ2smtvaLrm3ZAFJ4PY--FDB2usW8BRBv0Vgxql0Q-L8X5V5FFubiAIn2epCqksCWSjozdPxt7l1Nbe0xlfO-Op9eBY-HMVRfnZVNbJ8Y1KhITUSueCvmqHMXdo2zbzxUVOHuaxc7lepBcL8kghvH2-TzIJutkDaqsi63GrsomQLkBq8sNKYbH37gXaoxuvIWmMn5DRecgFB_2gEoxqFOaS3Os7baU5iNUz9JnQ8_LOXbQXyMH7AFvBLTornF1Ww-MGl_IQsOr6oznlSzQ
 
+Кстати (via [url=https://zelenyikot.livejournal.com/123957.html?thread=36708405#t36708405]zeleniy_kot[/url]) снимки типа 
+https://a.radikal.ru/a19/1801/12/6ac8a27bb373.gif
+сделаны монохромной камерой.
+Попробуйте на корпусе рассмотреть золотистую фольгу и красный флаг.
+Поэтому и есть аналогичные ["синие"](https://glav.su/forum/1/682/messages/4452174/#message4452174)
+Китайские цветные снимки Луны другие:
+https://c.radikal.ru/c23/1801/b8/f1cca069a546.jpg
+Для того чтобы выяснять какой именно серый даже эталоны придумали, особенно при выборе пластика.
+Только в сравнении можно какой именно серый:
+https://pimpmykeyboard.com/template/images/absgray.jpg
 
-Шкуратов Ю. Г. Луна далекая и близкая – Харьков: ХНУ, 2006   
-http://ru.astron.kharkov.ua/library/books/Shkuratov_Moon_near_far_2.pdf
+Charts   - эталоны серых цветов  
+https://en.wikipedia.org/wiki/Color_chart    
+https://deskthority.net/wiki/Signature_Plastics_ABS_colours  
+https://pimpmykeyboard.com/template/images/absgray.jpg  
+https://www.pantone.com/pantone-tints-tones-plastic-standard-chip-collection  
+
+
+
 
 ### Плоскоземщики
 
