@@ -193,6 +193,9 @@ https://www.pantone.com/pantone-tints-tones-plastic-standard-chip-collection
 
 
 
+Систему цвета применили впервые на Союз-Аполлон где при определении цвета пустынь встала та же проблема.
+https://glav.su/forum/1/682/messages/4712398/#message4712398
+
 ### Плоскоземщики
 
 «И всё-таки она плоская!» «Вокруг света» 1969 г №5 в djvu - 25 кб
