@@ -664,7 +664,7 @@ https://www.hq.nasa.gov/alsj/a15/AS15-88-11903HR.jpg
 Панорама  
 https://www.hq.nasa.gov/alsj/a15/a15pan1674859.jpg
 
-Гифки из соoбщения Кота Мудраго 31 июля 2016 [link][https://glav.su/forum/1/682/messages/3937972/#message3937972]  
+Гифки из соoбщения Кота Мудраго 31 июля 2016 [link](https://glav.su/forum/1/682/messages/3937972/#message3937972)  
 
 Как заметаются следы (Кстати и почему на ЛРО следы иногда шире, чем от ровера):  
 https://j.gifs.com/R6mDKw.gif
@@ -676,7 +676,7 @@ https://ru.wikipedia.org/wiki/Павший_астронавт
 
 **По второй:**
 
-Журнал:
+Журнал:  
 https://www.hq.nasa.gov/alsj/a15/a15.rille.html#1652114 
 
 И описание фото о которых речь (в ссылке указан номер)  
