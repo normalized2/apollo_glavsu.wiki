@@ -678,6 +678,12 @@ https://j.gifs.com/ADzgWp.gif
 
 https://ru.wikipedia.org/wiki/Павший_астронавт
 
+https://upload.wikimedia.org/wikipedia/commons/8/8e/Apollo_15_The_last_picture_taken_during_EVA-3.jpg
+
+https://ru.wikipedia.org/wiki/Аполлон-15_(работа_на_Луне)#Завершение_третьей_прогулки
+
+https://upload.wikimedia.org/wikipedia/commons/2/27/Ap_15_landing_site_2.png
+
 **По второй:**
 
 Журнал:  
