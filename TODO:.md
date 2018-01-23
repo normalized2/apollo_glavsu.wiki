@@ -127,6 +127,11 @@ https://glav.su/forum/1/682/messages/4631278/#message4631278
 Так что увы - не должны никому кадры на одном руллоне ни колористически, ни по освещённости. ни по контрастности быть "одинаковыми". И даже на одном видосике, снятом одним безостановочным планом
 </details>
 
+-=MeXicaN=-	 
+Какого цвета этот негр? Или мулат, или загорелый белый?  
+http://freefotohelp.ru/articles/images/sun-back-light.jpg  
+[link](https://glav.su/forum/1/682/messages/4725774/#message4725774)  
+
 https://ru.wikipedia.org/wiki/Баланс_контрастности  
 https://ru.wikipedia.org/wiki/Баланс_белого_цвета  
 https://en.wikipedia.org/wiki/Color_balance  
