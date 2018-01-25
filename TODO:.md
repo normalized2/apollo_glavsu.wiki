@@ -201,8 +201,10 @@ https://deskthority.net/wiki/Signature_Plastics_ABS_colours
 https://pimpmykeyboard.com/template/images/absgray.jpg  
 https://www.pantone.com/pantone-tints-tones-plastic-standard-chip-collection  
 
+Soil spectral library and its use in soil classification  
+http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-06832010000300027
 
-
+google Spectral reflectance 
 
 Систему цвета применили впервые на Союз-Аполлон где при определении цвета пустынь встала та же проблема.
 https://glav.su/forum/1/682/messages/4712398/#message4712398
