@@ -201,17 +201,33 @@ https://deskthority.net/wiki/Signature_Plastics_ABS_colours
 https://pimpmykeyboard.com/template/images/absgray.jpg  
 https://www.pantone.com/pantone-tints-tones-plastic-standard-chip-collection  
 
-Soil spectral library and its use in soil classification  
-http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-06832010000300027
-
-google Spectral reflectance 
-
 Систему цвета применили впервые на Союз-Аполлон где при определении цвета пустынь встала та же проблема.
 https://glav.su/forum/1/682/messages/4712398/#message4712398
 
 
 https://ru.wikipedia.org/wiki/Аполлон-15_(работа_на_Луне)  
 В кратере Шпора астронавты обнаружили, что грунт вокруг опять казался им зеленоватым[35]. Ирвин предположил, что, может быть, всё дело в защитных светофильтрах гермошлемов. Что будет, если они привезут камни домой, а там они вовсе не будут выглядеть зелёными? Оба, не сговариваясь, подняли светофильтры. Когда через несколько секунд их глаза немного приспособились к яркому свету, оказалось, что зелёный цвет немного поблёк, но всё-таки, как сказал Скотт, это определённо был другой оттенок серого[35]. Несколько образцов грунта отправились в пакеты. Когда позже их изучали на Земле, они всё ещё имели зеленоватый оттенок.
+
+##### минералы и спектр
+
+Thermal Optical Properties of Lunar Dust Simulants and Their Constituents   
+https://www.researchgate.net/publication/268004306_Thermal_Optical_Properties_of_Lunar_Dust_Simulants_and_Their_Constituents  
+Страница 10 (Ильменит, Хромит)
+
+Morphological Interpretation of Reflectance Spectrum  
+http://www.scielo.br/pdf/sa/v71n6/10.pdf
+
+
+https://www.google.ru/search?q=Chromite&tbm=isch  
+https://www.google.ru/search?q=Ilmenite&tbm=isch  https://en.wikipedia.org/wiki/Ilmenite
+
+
+
+Soil spectral library and its use in soil classification  
+http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-06832010000300027
+
+google Spectral reflectance 
+
 
 ### Плоскоземщики
 
