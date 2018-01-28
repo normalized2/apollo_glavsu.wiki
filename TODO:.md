@@ -388,6 +388,12 @@ Biogon
 https://www.hq.nasa.gov/alsj/Biogon5.6_60mm_ZEISS.pdf  
 https://diglloyd.com/articles/ZeissPDF/ZeissWhitePapers/Zeiss-Distagon-Biogon-Hologon.pdf  
 
+Snell's window  
+https://en.wikipedia.org/wiki/Snell%27s_window
+
+ILPetr "О полном внутреннем отражении света в стекле и как мы это видим на лунных фото."  
+https://glav.su/forum/1/3216/messages/4729664/#message4729664
+
 ### Коллаж  
 
 Первоначальный коллаж был сделан в 2002 году, что видна из подписи к фотографии.на http://ligaspace.my1.ru/load/4-1-0-197 unar Module "Eagle" composite by Ed Hengeveld, [AS11-40-5863-69](http://www.hq.nasa.gov/office/pao/History/alsj/a11/AS11-40-5863-69.jpg), last modified  18-April-2002.
