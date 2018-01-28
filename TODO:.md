@@ -388,11 +388,17 @@ Biogon
 https://www.hq.nasa.gov/alsj/Biogon5.6_60mm_ZEISS.pdf  
 https://diglloyd.com/articles/ZeissPDF/ZeissWhitePapers/Zeiss-Distagon-Biogon-Hologon.pdf  
 
+ILPetr "О полном внутреннем отражении света в стекле и как мы это видим на лунных фото."  
+https://glav.su/forum/1/3216/messages/4729664/#message4729664
+
 Snell's window  
 https://en.wikipedia.org/wiki/Snell%27s_window
 
-ILPetr "О полном внутреннем отражении света в стекле и как мы это видим на лунных фото."  
-https://glav.su/forum/1/3216/messages/4729664/#message4729664
+https://activeanglingnz.files.wordpress.com/2016/12/cone-of-vision.png  (Пригодится при рыбалке)
+
+https://activeanglingnz.com/2017/02/01/the-science-of-stalking-fish/  
+https://www.google.ru/search?q=Snell%27s+window&tbm=isch  
+
 
 ### Коллаж  
 
