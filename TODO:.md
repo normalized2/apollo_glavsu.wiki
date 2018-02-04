@@ -229,6 +229,13 @@ http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-06832010000300027
 google Spectral reflectance 
 
 
+Оптическая иллюзия восприятия цвета  
+![](http://class-fizika.narod.ru/7_class/7_illusi/7_illusi6/kofka.gif)
+
+Дядя Вася ("черный" песок)  
+https://glav.su/forum/1/682/messages/4708024/#message4708024  
+http://economic-definition.com/images/1990021573.jpg
+
 ### Плоскоземщики
 
 «И всё-таки она плоская!» «Вокруг света» 1969 г №5 в djvu - 25 кб
