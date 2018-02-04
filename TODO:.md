@@ -229,7 +229,7 @@ http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0100-06832010000300027
 google Spectral reflectance 
 
 
-Оптическая иллюзия восприятия цвета  
+[Оптическая иллюзия восприятия цвета](http://class-fizika.narod.ru/7_illusi6.htm)  
 ![](http://class-fizika.narod.ru/7_class/7_illusi/7_illusi6/kofka.gif)
 
 Дядя Вася ("черный" песок)  
