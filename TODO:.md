@@ -236,6 +236,15 @@ google Spectral reflectance
 https://glav.su/forum/1/682/messages/4708024/#message4708024  
 http://economic-definition.com/images/1990021573.jpg
 
+
+Apollo 8 Apollo 10
+
+https://d.radikal.ru/d33/1801/5a/bae3b5e23c32.jpg
+
+Apollo 11
+
+http://s008.radikal.ru/i304/1711/a7/8cc47154ff11.jpg
+
 ### Плоскоземщики
 
 «И всё-таки она плоская!» «Вокруг света» 1969 г №5 в djvu - 25 кб
