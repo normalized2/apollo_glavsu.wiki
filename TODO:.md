@@ -30,6 +30,11 @@ http://www.forbes.ru/biznes/100-let-forbes349323-sistemnyy-podhod-pochemu-lunnyy
 Модель Луны:  
 https://glav.su/forum/1/682/messages/4552507/#message4552507
 
+Лунный глобус, LOLA  
+Опровергатели утверждают, что так снималась фальшивая Луна "Кубриком".  
+
+http://www.balancer.ru/g/p4639241
+
 Technik	 
 https://glav.su/forum/1/682/messages/4682188/#message4682188
 
