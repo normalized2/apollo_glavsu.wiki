@@ -418,6 +418,23 @@ invisiblekincajou: "ковбоев" из приводнившегося А11 в�
  
 
 
+
+https://en.wikipedia.org/wiki/Reduced_muscle_mass,_strength_and_performance_in_space#Apollo  
+The exercise device used on some Apollo missions was based on the Exer-Genie developed by Exer-Genie, Inc., Fullerton, CA. Within the cylinder, the nylon cords rotate around a shaft, developing controlled resistance. The cords are attached to loop handles. When not in use, the flight device was stored in a cloth bag (inset).
+
+
+
+http://www.astrocryptotriviology.com/one-man-resistance-exercise/  
+
+> For example, as early as the final Mercury mission in 1963, the pilot was provided with a bungee-based exercise device to offset the debilitating effects of confinement and weightlessness. A similar device, with foot loops and a handle, was used on the longer Gemini missions in 1965 to provide a calibrated, repeatable cardiovascular stress to allow flight surgeons on Earth to estimate the degree of cardiovascular deconditioning as weightlessness continued.
+
+> The Apollo spacecraft were roomy enough to allow the astronauts to exercise with the Exer-Genie (below), a device that was small and inexpensive enough to be found in many 1960s-era homes, including my family's. The Exer-Genie was developed in 1966 by Dean D. Miller, a consultant to Lockheed Missiles and Space Co, of Sunnyvale, California, as the "complete exercise program" for MOL .
+
+Bungee exercise device used in Gemini missions in 1965. (Photo credit: NASA)
+![](https://static1.squarespace.com/static/567aba060e4c11c6f59bded5/t/5691bafaa12f449cd6501cae/1452391164068/)
+NASA engineer Ed Hoskins demonstrating the Exer-Genie device to be used on Apollo 7 in October 1968. (Photo credit: Ralph Morse, LIFE, September 27, 1968.)
+
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
