@@ -479,6 +479,34 @@ https://www.popsci.com/why-did-nasa-still-use-pure-oxygen-after-apollo-1-fire
 
 http://forum.ixbt.com/topic.cgi?id=64:4173:1037#1037
 
+
+Склеили в итоге в модуле (уже после сна, перед выходом, а в это время на Земле решали, а  Джон Янг тестировал проверял )
+Но перед этим Сернан "на улице" тоже пытался прикрепить крыло клейкой лентой (видео на youtube "Fixing lunar rover with duct tape"  ZzHEyUkyt9Y но там чуть чуть совсем)
+
+На сайте www.workingonthemoon.com указано множество моментов где она использовалась.    
+http://www.workingonthemoon.com/WOTM-DuctTape.html   
+А также описание от туда:  
+
+До  Apollo 16, команда имела рулон клеящейся ленты в кабине лунного модуля, но не брала его при выходе. С 16 брали. Использовалась много раз (на сайте есть список с некоторыми фотографиями).
+
+Лента работает хорошо внутри модуля, снаружи мешала пыль (в том числе на перчатках), и приходилось использовать один кусок ленты, чтоб очистить  другой. А также заботится о том, чтоб оставлять достаточной длины кончик.
+
+На ютубе видео также есть видео:  
+How Duct Tape Saved the Lives of the Apollo 13 Crew  
+https://www.youtube.com/watch?v=eeEM_IBUv70   
+Там можно рассмотреть ленту и как оставлялся кончик, и эта лента не такая как скотч, или металлизированная лента или простая изолента.   
+Эта лента которая у нас называется  ТПЛ (тканево-полиэтиленовая лента), "сантехническая", 
+ в США её называют "Duct tape" или «100-мильная лента» (главным образом в армии).
+
+Сделана эта лента из ткани, ламинированной полиэтиленом, или же из полиэтилена, армированного стекловолокнами. Характерная черта — она легко рвется руками из-за волокон, армирующих ленту. 
+
+Fixing lunar rover with duct tape  
+https://www.youtube.com/watch?v=ZzHEyUkyt9Y
+
+Apollo 17 Commander Gene Cernan recalls fixing a lunar rover problem with duct tape during his December 1972 mission. Cernan's interview was part of the commemoration of NASA's 50th anniversary in 2008.  
+https://www.youtube.com/watch?v=G9ATcVUUJ0k
+
+
 ###  Двигатели системы ориентации Служебного модуля без обтекателя, разве их не должно сдуть?
 
 ![](http://image.sciencesource.com/preview/SN2497-Apollo-Service-Module-thruster-quad.jpg)  
