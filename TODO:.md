@@ -446,6 +446,9 @@ Bungee exercise device used in Gemini missions in 1965. (Photo credit: NASA)
 NASA engineer Ed Hoskins demonstrating the Exer-Genie device to be used on Apollo 7 in October 1968. (Photo credit: Ralph Morse, LIFE, September 27, 1968.)
 
 
+Летал ли на орбиту «Джемини»?  
+https://habr.com/post/392937/
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
