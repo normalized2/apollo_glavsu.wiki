@@ -449,6 +449,10 @@ NASA engineer Ed Hoskins demonstrating the Exer-Genie device to be used on Apoll
 Летал ли на орбиту «Джемини»?  
 https://habr.com/post/392937/
 
+
+"Александр Хохлов про возвращение космонавтов на Землю"  
+https://www.youtube.com/watch?v=XXRDSh-fqC8
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
