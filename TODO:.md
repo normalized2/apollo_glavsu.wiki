@@ -49,6 +49,9 @@ http://www.balancer.ru/g/p4639241
 Technik	 
 https://glav.su/forum/1/682/messages/4682188/#message4682188
 
+Перегрев  наработка на отказ  
+https://glav.su/forum/1/682/messages/4966193/#message4966193
+
 
 <a href="Прыжки#Высокие-прыжки">Прыжки</a>
 
