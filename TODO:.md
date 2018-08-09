@@ -15,6 +15,7 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 
 ### Испытания, тестирование, тренажеры
 
+
 LM посадка испытание  
 https://glav.su/forum/1/682/messages/4530739/#message4530739
 
@@ -98,6 +99,11 @@ BomBarDir
 
 Скриншоты Взяты из книги "Stages to Saturn. A Technological History of the Apollo/Saturn Launch Vehicles", Roger E. Bilstein, 1996  https://history.nasa.gov/SP-4206/sp4206.htm  
 Конкретно со стр 286.  https://history.nasa.gov/SP-4206/ch9.htm#286  
+
+
+#### Лунохода
+
+http://tehnoomsk.ru/sites/default/files/gorkogolunoxod215.jpg  (современная модель-аттракцион)
 
 ### Цвет
 
