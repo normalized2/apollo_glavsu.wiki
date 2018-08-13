@@ -49,6 +49,7 @@ https://zelenyikot.livejournal.com/123957.html?thread=36626741#t36626741
 - http://www.skeptik.net/conspir/moonhoax.htm
 - http://menonthemoon.narod.ru/photos_2_12.html
 - http://apollofacts.wikidot.com/faq
+- http://www.clavius.org/envsun.html
 
 
 
