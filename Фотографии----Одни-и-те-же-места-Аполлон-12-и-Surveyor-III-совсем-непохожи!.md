@@ -96,7 +96,7 @@ https://glav.su/forum/1/682/messages/4978829/#message4978829
 
 https://www.lpi.usra.edu/resources/mapcatalog/Surveyor/press_releases/surveyor_III/67-H-878.jpg  
 https://glav.su/files/messages/2018/08/11/4978829_c5da1a08cdafe3a41dfb1d7d972ca933.jpg  
-https://glav.su/files/messages/2018/08/11/4978829_c5da1a08cdafe3a41dfb1d7d972ca933.jpg  
+https://glav.su/files/messages/2018/08/11/4978829_1653ab18f1131081ea9e30dd50f6b5ad.jpg  
 
 https://glav.su/forum/1/682/messages/4978780/#message4978780
 
