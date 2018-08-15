@@ -495,6 +495,10 @@ http://12apr.su/books/item/f00/s00/z0000061/index.shtml
 https://ru-cosmos.livejournal.com/800604.html  
 
 
+Аполлон-17 возвращение на Землю  (хроника)
+https://youtu.be/av5i1k32Ccg  (http://apollo17.org)  
+https://www.youtube.com/watch?v=aFYl-TbxskA   
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
