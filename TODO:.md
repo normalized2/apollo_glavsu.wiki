@@ -557,6 +557,12 @@ https://www.youtube.com/watch?v=00Tz37W2vAI
 
   https://en.wikipedia.org/wiki/Gemini_space_suit#G5C_suits
 
+См. Также отрывок  *Gemini - Steps to the Moon* (выше ниже).
+
+Фото Джемини:  
+https://commons.wikimedia.org/wiki/File:Gemini_4_McDivitt_and_White_enter_spacecraft.jpg
+
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
