@@ -538,6 +538,25 @@ https://www.youtube.com/watch?v=00Tz37W2vAI
 > А всё потому что регламент такой.
 > 168 суток в космосе.
 
+
+
+>   — Сами посудите: корабль длиной 33 метра, на борту, при отправлении, вместе со свитой камергера Резанова — 84 человека. Вы их даже во фрунт выставить не можете.  
+>   Всего одна каюта, капитанская, 5,5 квадратных метра при высоте потолка 1,65. Для сравнения: рост Крузенштерна был больше 1,80 метра.  
+>   В эту капитанскую каюту, которая считается не только местом отдыха, но и местом работы, за месяц до отправления подселяют камергера, притом что камергер — человек избалованный, богатый и благополучный.  
+>   Прибавьте к этому единственный гальюн, предназначенный только для капитана: для остальных гальюн — это веревочки, привязанные к бушприту.  
+>   Офицеры не имеют кают, у них были лишь «лазы», где можно только поспать. Я уже не говорю о том, в каких условиях живет личный состав…  
+>   Поскольку никаких холодильников не существовало, то на палубе — клетки с живыми курами и свиньями, стоит запах...  
+  https://www.kommersant.ru/doc/3706854
+  "Как Иван Крузенштерн возглавил первое российское кругосветное плавание. С подробностями — член РГО Алексей Крузенштерн"
+
+
+
+ На Джемини-7 скафандры снимали
+
+  During the mission, Lovell was the first person to take his pressure suit off, which was achieved with great difficulty due to his size. Borman later was able to get his suit off, and biomedical data collected during the flight confirmed that astronauts would be more comfortable during Apollo lunar flights in a shirt-sleeve environment, wearing flight suits during "non-critical" phases of the mission. This led to the wearing of such flight suits from Apollo 7 to the present day. The G5C suit somewhat resembles the current Soyuz Sokol pressure suits worn by Russian-launched ISS crews.
+
+  https://en.wikipedia.org/wiki/Gemini_space_suit#G5C_suits
+
 ### Кислородная атмосфера
 
 Q: Почему после трагедии Аполло-1 НАСА продолжало использовать кислородную атмосферу. Почем сейчас не используют.
@@ -1021,3 +1040,19 @@ anomaly report
 https://lozga.livejournal.com/135452.html  
 
 >  Следующая история - в 2015 году я написал публикацию [про историю космического туалета](http://lozga.livejournal.com/92396.html), в которой рассказал, какой интересный и непростой путь прошла космическая ассенизация. В 2016 году я увидел цитаты из этой публикации на ресурсе конспирологов в статье, которая пыталась заявить, что космических туалетов (и, следовательно, полетов) в США до шаттлов не было вообще, то есть совершенно противоположное.
+
+
+*Gemini - Steps to the Moon*, Shayler David  
+There were three waste management systems used on Gemini - two for urine and one for solid waste. The first urine collection device was used for pre-launch and launch phases, and was a Y-shaped neoprene-coated nylon bag which fitted inside the suit around the pelvic region. The first of two openings was the inflow receptacle with fitted rubber sleeves - one inside the bag and one outside - which ensured that the urine flowed only one way, into the bag.
+  
+Upon reaching orbit, the zipper that extended from the lower front of the suit between the legs to the back was unzipped, and the bag was removed. The rubber sleeve was clamped off with a hose clamp, completle sealing off device. A second opening was located above the inflow receptacle but on the opposite side. To this, the astronaut connected a hose which was connected to the overboard dump system. Once eptied the bag was folded and stored.
+
+The pre-launch and launch device could no be worn for long period in orbital flight, because of discomfort, and because of the need (and inconvenience) to empty it. For orbital periodsm the austronauts used a second device - the inflight Urine Transport Syste,, whoch was desined to be fitted immediatly prior to use and then afterwards removed. The urine was dumped overboard, and the system was then stored until needed again. The Transport System consisted of a urine reciever with a one-way valve and a small wire mesh to prevent any solid particles from floweing into the system. A manually operated shut-off valve also served as a preventive against urine back-flow. The rectangular urine collection bag was made of neoprene-nylon with a 37.18 fluid ounce urine sampler valve, alolowing a 2.5-fluid ounce sample to be drawn off via a tube, for medical purposes. There was also a quick-disconnect fitting.
+
+An alluminium tee connected to the bag, one end of which was connected to the roll-on rubber recvevier and shut-off valve, while the sampler valve (also used to empty the device) and  quick-disconnect fitting was located on th other end. The system cpuld also feature the Chemical Urine Volume Measurement System (CUVMS) as an integral element, by inserting a known amount of tracer chemical into the urine. The quick-disconnect fitting was attatchedto a hose for overboard dumping controlled by manual valves. When emptied, the syste, was disconnected from the overboard dump, and was stored until required.
+
+Fecal waste managment was more of a problem on a flight, as it could not be flushed overboard. The solid waste had to remain on a board for a durration of the mission, which created a storage as well as a sanitation problem. Collection in microgravity is also a problem, especially if the waste is a diluted consistency. Gemini astrinauts used a lightweight nylon-polyethylene laminated plastic collection bag, measuring 7 imches wide at the base and 12 inches in length, with a 4-inch circular opening at the top of the bag. This opening included a 1 1/4-inch flange of wax paper-covered adhesive surgical tape that attatched to the astronaut's body. Each crew-member was provided with one bag per flight dat, plus 20% excess for contingency.
+
+Use of the bag began with the insertion of germicidal pouch inside the collection bag. The protective wax paper was then removed, and the collection bag was firmly sealed against the buttocks. A finger thimble was built into the the side of the bag near the opening for correct positoning of the bag. After use, the bag was removed from tha body. Used toilet tissues wer also inserted into the bag, and the top opening was sealed by folding th seal lip in half against itself. The germicide pouch was then reptured by eternal pressure, and its 0.35-fliud ounce liquid cintent mixed with the faecal material to prevent build-up of gas during storage. The used and sealed bag was then stored in a waste product storage container.
+
+
