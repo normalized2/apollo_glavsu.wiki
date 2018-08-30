@@ -44,13 +44,55 @@ https://zelenyikot.livejournal.com/123957.html?thread=36626741#t36626741
   - [Расчет расстояния между посадочной ступенью ЛМ и соплом взлетной ступени.](Велюров---Расчет-расстояния-между-посадочной-ступенью-ЛМ-и-соплом-взлетной-ступени.)
 - [Макет «Аполлона» обнаружили советские рыбаки](Макет-«Аполлона»-обнаружили-советские-рыбаки)
 
-Дополнительно:
+#### Дополнительно:
 - http://lurkmore.to/Лунный_заговор
 - http://www.skeptik.net/conspir/moonhoax.htm
 - http://menonthemoon.narod.ru/photos_2_12.html
 - http://apollofacts.wikidot.com/faq
 - http://www.clavius.org/envsun.html
 
+#### Видеоролики:
+"Были ли американцы на Луне"
+https://www.youtube.com/watch?v=g6JTBOKgmJs&t=254s   (22 апр. 2018  )
+<details>
+<summary>Содержание</summary>
+
+- [00:29](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=00m29s) - Лунный заговор
+- [01:02](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=01m02s) - Коротко о программе Аполлон
+- [04:04](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=04m04s) - Основные доказательства фальсификации лунных миссий
+- [04:14](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=04m14s) - Космонавты должны были умереть от радиации пролетая пояс Ван Алена
+- [05:26](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=05m26s) - Флаг развивается, как на ветру, хотя атмосферы на Луне нет
+- [07:39](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=07m39s) - А куда делся лунный грунт привезенный американцами?
+- [08:11](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=08m11s) - Советник Дональда Трампа по науке заявил, что американцы никогда не летали на Луну
+- [09:59](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=09m59s) - А кто управляет камерой на Луне следя за взлетом Аполлона 17
+- [10:38](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=10m38s) - На всех фотографиях с Луны нет звезд
+- [12:28](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=12m28s) - Нет ни одного фото или видео момента, когда астронавт вылезает из люка
+- [14:54](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=14m54s) - Луна - это голограмма
+- [16:55](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=16m55s) - Режиссер Стэнли Кубрик в предсмертном интервью признался, что лично занимался съемкой программы Аполлон в павильоне в Голливуде
+- [21:12](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=21m12s) - Доказательства реальности полетов американцев на Луну
+- [23:27](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=23m27s) - Наш гость - Владимир Сурдин
+- [24:02](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=24m02s) - Были ли американцы на Луне?
+- [24:07](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=24m07s) - Главные аргументы нахождения американцев на Луне
+- [30:56](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=30m56s) - Аргументы сторонников лунного заговора
+- [31:10](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=31m10s) - Поддельно-бодрые астронавты NASA
+- [34:17](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=34m17s) - Лунные трещины
+- [35:24](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=35m24s) - NASA скрывает инопланетян на Луне
+- [40:47](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=40m47s) - Что еще должны были сделать американцы во время программы "Аполлон"?
+- [44:11](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=44m11s) - Какие бы Вы провели исследования на Луне, окажись у Вас такая возможность?
+- [47:19](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=47m19s) - А Вы помните тот момент, когда американцы высадились на Луну? Как на это отреагировали жители СССР?
+- [49:45](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=49m45s) - Чем Луна на данный момент интересна для нас с практической точки зрения?
+- [50:15](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=50m15s) - Колонизация Луны
+- [50:54](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=50m54s) - Луна, как госпиталь.
+- [51:38](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=51m38s) - Научный базы на Луне
+- [52:06](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=52m06s) - Луна, как место для хранения информации.
+- [54:35](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=54m35s) -  Отправка на Марс человека или робота. Что лучше?
+- [58:59](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=58m59s) - Главные открытия, которые были сделаны во время американской лунной программы
+- [01:02:51](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=01h02m51s) - Инопланетяне
+- [01:04:42](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=01h04m42s) - Обучающие материалы от В.Г. Сурдина
+- [01:06:25](https://www.youtube.com/watch?v=g6JTBOKgmJs&t=01h06m25s) - Итоги﻿
+</details>
+<br />
+<br />
 
 
 Тематическое моделирование
