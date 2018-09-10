@@ -595,7 +595,21 @@ https://www.popsci.com/why-did-nasa-still-use-pure-oxygen-after-apollo-1-fire
 
 
 
+А вот тут ещё много про то, почему такая атмосфера была выбрана ещё на Меркюри и почему она перекочевала на Аполлоны, хотя по задумке там должен был быть не чистый кислород, 50/50 с азотом:  
+https://history.nasa.gov/SP-368/s2ch5.htm  
+[link](https://glav.su/forum/1/682/messages/5011698/#message5011698)
 
+
+Интересно, что для Apollo Application Program, которая, как известно, дальше Скайлэб и Союз-Аполло не пошла, слитая в пользу шаттлов, но предполагала более длительные (чем двухнедельные на Луну) полёты, разрабатывалась переделка Apollo CM под кислородно-азотную атмосферу. 
+
+> A two-gas  atmospheric control system applicable to the Apollo Appli­-
+> cations Program has  been designed and developed.  The hardware is  con­-
+> figured to integrate into the Apollo Command Module  (CM) but  is  not 
+> flight qualified.  This report  describes the system selection, design, 
+> hardware status,  and test results.
+
+Two-Gas Environmental Control For The Apollo Command Module. Nasa Program Apollo Working Paper No.1321, Msc July 12, 1967  
+https://ntrs.nasa.gov/search.jsp?R=19700025125  
 
 ### Скотч
 
@@ -605,7 +619,7 @@ http://forum.ixbt.com/topic.cgi?id=64:4173:1037#1037
 Склеили в итоге в модуле (уже после сна, перед выходом, а в это время на Земле решали, а  Джон Янг тестировал проверял )
 Но перед этим Сернан "на улице" тоже пытался прикрепить крыло клейкой лентой (видео на youtube "Fixing lunar rover with duct tape"  ZzHEyUkyt9Y но там чуть чуть совсем)
 
-На сайте www.workingonthemoon.com указано множество моментов где она использовалась.    
+На сайте www.workingonthemoon.com указано множество моментов где она использовалась.     
 http://www.workingonthemoon.com/WOTM-DuctTape.html   
 А также описание от туда:  
 
