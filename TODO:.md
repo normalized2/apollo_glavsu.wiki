@@ -763,8 +763,11 @@ https://3.bp.blogspot.com/--ZDN6jGtxuM/UeNF55CodZI/AAAAAAAAAsE/UAZYyxLtUHE/s640/
 
 
 Soyuz undocking, reentry and landing explained  
-Описание как управляется Союз сходя с НОО  
-https://www.youtube.com/watch?v=-l7MM9yoxII
+Описание и видео как управляется Союз сходя с НОО  (корректируя траекторию автоматикой с возможным ручым управлением )
+https://www.youtube.com/watch?v=-l7MM9yoxII  
+
+Союз: Специализированный тренажер ручного управляемого спуска  ( [Liss](https://glav.su/forum/1/682/messages/5026154/#message5026154): "хотя в реальности никто с далекого 1967 года ни разу не делал этого в полете")  
+http://www.gctc.ru/main.php?id=2916  
 
 Dragon (фотография его приземления на парашутах снятая с корабля)  
 https://twitter.com/SpaceX/status/843488532035338240
