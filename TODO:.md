@@ -765,6 +765,7 @@ https://3.bp.blogspot.com/--ZDN6jGtxuM/UeNF55CodZI/AAAAAAAAAsE/UAZYyxLtUHE/s640/
 Soyuz undocking, reentry and landing explained  
 Описание и видео как управляется Союз сходя с НОО  (корректируя траекторию автоматикой с возможным ручым управлением )
 https://www.youtube.com/watch?v=-l7MM9yoxII  
+https://www.youtube.com/watch?v=PMtm4fteV8Q  (на русском)
 
 Союз: Специализированный тренажер ручного управляемого спуска  ( [Liss](https://glav.su/forum/1/682/messages/5026154/#message5026154): "хотя в реальности никто с далекого 1967 года ни разу не делал этого в полете")  
 http://www.gctc.ru/main.php?id=2916  
@@ -842,9 +843,9 @@ https://sites.wrk.ru/cache/sites/e/p/epizodsspace.testpilot.ru/bibl/nk/2004/1/64
 союз
 http://www.rusproject.org/pages/analysis/analysis_2/images/zond/shema%20posadki%20zond.jpg
 
-
-
-
+[Liss](https://glav.su/forum/1/682/messages/5027683/#message5027683)   
+А давайте Вы как квалифицированный и ответственный исследователь изучите какой-нибудь отчет о полете Gemini, например, https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19750067644.pdf, найдете ответы на свои вопросы и расскажете всем.  
+Разделы 5.1.5, 6.1.4, 7.1.1, 7.1.2 ну и другие тоже.  
 
 
 #### Обгорание  
