@@ -15,6 +15,9 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 
 ### Испытания, тестирование, тренажеры
 
+Фотогаллерея  "Подготовка к первой пилотируемой миссии на Луну. Как это было"  
+https://hi-news.ru/space/galereya-podgotovka-k-pervoj-pilotiruemoj-missii-na-lunu-kak-eto-bylo.html
+
 <details>
 <summary>
 перегрев Баску:
