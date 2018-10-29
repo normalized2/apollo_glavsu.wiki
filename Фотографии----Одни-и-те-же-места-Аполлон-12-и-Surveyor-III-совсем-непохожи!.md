@@ -346,9 +346,9 @@ http://images.vfl.ru/ii/1533586237/f765f457/22788666.jpg
 
 [AS12-48-7103](https://www.flickr.com/photos/projectapolloarchive/21469409550/in/album-72157658982137872/) flickr.  
 
-
-
-
+Ини Рас   
+https://cont.ws/uploads/messages/98/d2/f7/fe/a957ab821f41604a7d9f3453.jpg  
+https://cont.ws/post/1107843#comment12283255  
 
 
 
