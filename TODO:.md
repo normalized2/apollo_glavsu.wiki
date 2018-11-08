@@ -713,6 +713,9 @@ https://lozga.livejournal.com/135452.html
 
 >  Следующая история - в 2015 году я написал публикацию [про историю космического туалета](http://lozga.livejournal.com/92396.html), в которой рассказал, какой интересный и непростой путь прошла космическая ассенизация. В 2016 году я увидел цитаты из этой публикации на ресурсе конспирологов в статье, которая пыталась заявить, что космических туалетов (и, следовательно, полетов) в США до шаттлов не было вообще, то есть совершенно противоположное.
 
+Туалет на МКС: (пакетики, только крепятся не скочтчем а в стульчаке):  
+https://youtu.be/Ofdiz-e9MSc  
+[link](https://glav.su/forum/1/682/messages/5083521/#message5083521)  
 
 *Gemini - Steps to the Moon*, Shayler David  
 There were three waste management systems used on Gemini - two for urine and one for solid waste. The first urine collection device was used for pre-launch and launch phases, and was a Y-shaped neoprene-coated nylon bag which fitted inside the suit around the pelvic region. The first of two openings was the inflow receptacle with fitted rubber sleeves - one inside the bag and one outside - which ensured that the urine flowed only one way, into the bag.
