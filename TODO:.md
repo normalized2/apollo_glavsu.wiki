@@ -137,6 +137,20 @@ BomBarDir
 http://tehnoomsk.ru/sites/default/files/gorkogolunoxod215.jpg  (современная модель-аттракцион)
 
 
+#### Лунного модуля
+
+[link](https://glav.su/forum/1/682/messages/5083915/#message5083915)  
+> Искренне сочувствую. Описание полета LM-1 (Apollo 5) прошло мимо Вас. Вполне себе отработали работающую схему с красочным названием fire in the hole.   
+> Это не считая того, что вначале она была оттестирована на стенде на Земле.  
+
+https://glav.su/files/messages/2018/11/08/5083915_ff532000836a05f3e554675d83941451.png  
+https://glav.su/files/messages/2018/11/08/5083915_1a72179e6fcfc1824bbce74765b55e20.png  
+Apollo experience report: Ascent propulsion system  
+https://ntrs.nasa.gov/search.jsp?R=19730010173  
+
+
+
+
 ### Цвет
 
 [[Цвет]]
