@@ -239,6 +239,8 @@ https://glav.su/forum/1/682/messages/4519280/#message4519280
 
 https://glav.su/forum/1/682/messages/4519626/#message4519626
 
+См. также [[Навигация]]
+
 ### Почему-сейчас-не-летают
 
 [[Почему-сейчас-не-летают]]
@@ -350,6 +352,30 @@ http://intpicture.com/wp-content/uploads/2011/09/Capture4.jpg
 
 
 [link](https://glav.su/forum/1/682/messages/4560196/#message4560196)
+
+
+### Abort System
+
+При прилунении
+
+[link](https://glav.su/forum/1/682/messages/5083949/#message5083949)  
+Обоснованием риска служила возможность на любой высоте более 60 метров прекратить спуск и уйти от лунной поверхности на орбиту.   
+Ниже 60 метров при внезапном отказе посадочного двигателя астронавты не успевали разделить ступени и включить взлетный двигатель.  
+
+
+
+> One of the major difficulties during the landings for the flight controllers was how to cope with what was known as the 'dead man's zone' - a term NASA didn't like and tried to discourage.
+
+> This was defined as the period towards the end of the descent when there was no way of aborting the flight in the event of a mishap. Lasting for about ten seconds, it was that time when the combination of low altitude and high rate of descent made it impossible for the ascent engine to overcome the downward inertia of the LM.
+
+> http://www.collectspace.com/ubb/Forum29/HTML/001130.html  
+
+Границы только плавают у разных рассказчиков в пределах от 200 до 50 футов. У Сернана - 200:
+
+> "Below the 200-foot level, you are in the dead man’s curve," says Cernan. "Past that point, if the descent engine quit burning for any reason, you would fall to the surface and crash before you could manually abort."
+
+
+
 
 ### Расчет температур
 
