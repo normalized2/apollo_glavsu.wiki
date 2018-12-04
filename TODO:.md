@@ -800,3 +800,18 @@ Use of the bag began with the insertion of germicidal pouch inside the collectio
 
 > ILPetrРоссия(1 год 5 месяцев)(18:16:36 / 05-03-2018)
 > Вы же интересовались "что из "разработанного", кроме ручки, использовалось в дальнейшем", я привел пример - а Вы вдруг не довольны... Или довольны? Что не только ручки, но и элементы конструкции ЖРД, костюмы водяного охлаждения, сублимационные холодильники, топливные элементы? Те же гермомолнии в скафандрах и срасательных термогидрокостюмах? Да та же застежка-липучка Велкро, которая сегодня массова как туалетная бумага, и та последышь лунной программы. laugh 
+
+
+#### Вырезки из газет о запуске
+
+[link](https://glav.su/forum/1/682/messages/5115267/#message5115267)  
+
+https://glav.su/files/messages/2018/12/04/5115267_b53c435ca68f76973f5661b6b977bc69.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_b452e01bca405733d6eca627768f4f51.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_71d8c1dabe5b55ef90d844f7bcaa3153.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_ef173755391e3fba5557b639fa3ad575.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_388387000b53e9ff0110a08eb544dcb1.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_486ac5d22e17653f3a181173c6618c59.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_15d2d67afb1b761a41f97f17bb4495d6.jpg  
+https://glav.su/files/messages/2018/12/04/5115267_b5ac0092180cdc4366644547e052f2dc.jpg  
+
