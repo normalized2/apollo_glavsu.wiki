@@ -51,6 +51,20 @@ https://zelenyikot.livejournal.com/123957.html?thread=36626741#t36626741
 - http://apollofacts.wikidot.com/faq
 - http://www.clavius.org/envsun.html
 
+# Фмльмы
+
+- "С Земли на Луну (1998)"  
+https://hdlava.me/serial/s-zemli-na-lunu.html#t:32-s:1-e:1  
+https://ru.wikipedia.org/wiki/%D0%A1_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8_%D0%BD%D0%B0_%D0%9B%D1%83%D0%BD%D1%83_(%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB)  
+
+-  Аппараты лунных программ:
+https://www.youtube.com/watch?v=y3limnizH0E&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu
+
+Серии 
+  1. Saturn V https://www.youtube.com/watch?v=y3limnizH0E&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu
+  2. Командный модуль / 2 серия
+
+
 #### Видеоролики:
 "Были ли американцы на Луне"
 https://www.youtube.com/watch?v=g6JTBOKgmJs&t=254s   (22 апр. 2018  )
