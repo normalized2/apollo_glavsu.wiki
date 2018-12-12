@@ -51,18 +51,28 @@ https://zelenyikot.livejournal.com/123957.html?thread=36626741#t36626741
 - http://apollofacts.wikidot.com/faq
 - http://www.clavius.org/envsun.html
 
+"Александр Соколов: Как спорить с адептами лженауки?"
+- https://www.youtube.com/watch?v=3tuYHoewx7w&feature=youtu.be&t=5504
+- https://www.youtube.com/watch?v=KeSu4Y2lR6c&feature=youtu.be&t=2039
+
 # Фмльмы
 
 - "С Земли на Луну (1998)"  
 https://hdlava.me/serial/s-zemli-na-lunu.html#t:32-s:1-e:1  
 https://ru.wikipedia.org/wiki/%D0%A1_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8_%D0%BD%D0%B0_%D0%9B%D1%83%D0%BD%D1%83_(%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB)  
 
--  Аппараты лунных программ:
+-  Аппараты лунных программ (2008):
 https://www.youtube.com/watch?v=y3limnizH0E&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu
 
 Серии 
-  1. Saturn V https://www.youtube.com/watch?v=y3limnizH0E&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu
-  2. Командный модуль / 2 серия
+
+  1. [Saturn V](https://www.youtube.com/watch?v=y3limnizH0E&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu)
+  2. [Командный модуль](https://www.youtube.com/watch?v=9iDknuR5bBc&index=2&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu)
+  3. [Навигация](https://www.youtube.com/watch?v=7MZ14nZUXyQ&index=3&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu)
+  4. [Лунный модуль](https://www.youtube.com/watch?v=hIoSk1ektpc&index=4&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu)
+  5. [Скафандры](https://www.youtube.com/watch?v=pB8b5NYC5sg&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu&index=5)
+  6. [Лунный автомобиль](https://www.youtube.com/watch?v=WrilyDX_nPw&list=PLOSm4Um4FvzgalKUWoitVOvaTpYgWruDu&index=6)
+...
 
 
 #### Видеоролики:
