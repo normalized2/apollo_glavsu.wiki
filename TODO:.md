@@ -602,8 +602,9 @@ Alexxey
 Перегрев:
 https://glav.su/forum/1/3216/messages/4715744/#message4715744
 
-Чехлы  
-https://glav.su/forum/1/682/messages/5121140/#message5121140
+Чехлы  на фотоаппаратах:
+https://glav.su/forum/1/682/messages/5124514/#message5124514  
+https://glav.su/forum/1/682/messages/5121140/#message5121140  
 
 ### Расчет температур
 
