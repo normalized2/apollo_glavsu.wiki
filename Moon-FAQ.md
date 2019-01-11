@@ -195,6 +195,7 @@ https://www.youtube.com/watch?v=ZmuKHNMqAFQ
 
 Лунного заговора не было, полет на Луну - выдумка американцев? Кубрик, NASA   S.G. Collins.  
 https://www.youtube.com/watch?v=MgE5EQTyCMM  
+https://youtu.be/hr4lQwDD0GQ  (с русским переводом и субтитрами)   
 
 
 Тематическое моделирование
