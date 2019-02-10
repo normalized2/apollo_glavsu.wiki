@@ -198,8 +198,37 @@ https://www.youtube.com/watch?v=MgE5EQTyCMM
 https://youtu.be/hr4lQwDD0GQ  (с русским переводом и субтитрами)   
 
 
-Тематическое моделирование
+#### Статьи КОСМОС zen/deep_cosmos
+
+Почему на лунных фотографиях не видно звёзд?  
+https://zen.yandex.ru/media/deep_cosmos/pochemu-na-lunnyh-fotografiiah-ne-vidno-zvezd-5c03f7058add3203c83c8d29  
+
+
+Были ли американцы на Луне?  
+https://zen.yandex.ru/media/deep_cosmos/byli-li-amerikancy-na-lune-5ba0dcf8d282ff00aa27eda5
+
+Есть ли доказательства того, что американцы были на Луне?  
+https://zen.yandex.ru/media/deep_cosmos/est-li-dokazatelstva-togo-chto-amerikancy-byli-na-lune-5bd2a1fe6b4c0f00aa2839b6
+
+Почему у СССР не получилось отправить человека на Луну?  
+https://zen.yandex.ru/media/deep_cosmos/pochemu-u-sssr-ne-poluchilos-otpravit-cheloveka-na-lunu-5c20e1bd386e1300aa80724f
+
+На каком максимальном расстоянии от Земли бывал человек?  
+https://zen.yandex.ru/media/deep_cosmos/na-kakom-maksimalnom-rasstoianii-ot-zemli-byval-chelovek-5c3924367cfae500aa85b6ba  
+
+Почему американцы перестали летать на Луну?  
+https://zen.yandex.ru/media/deep_cosmos/pochemu-amerikancy-perestali-letat-na-lunu-5c48dddc9ad87a00add3e3db  
+
+Верите ли вы в то, что американцы подделали полет к Луне?  
+https://zen.yandex.ru/media/deep_cosmos/verite-li-vy-v-to-chto-amerikancy-poddelali-polet-k-lune-5c39e435f896a200ab70a49e  
+
+Почему места высадки на Луну не видно в телескоп?  
+https://zen.yandex.ru/media/deep_cosmos/pochemu-mesta-vysadki-na-lunu-ne-vidno-v-teleskop-5c5e95989e90b000addf0334  
+
+
+##### Тематическое моделирование
 - https://normalized2.github.io/moon/index.html#/model
+
 
 
 
