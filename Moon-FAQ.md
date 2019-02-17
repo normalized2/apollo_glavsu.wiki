@@ -226,6 +226,9 @@ https://zen.yandex.ru/media/deep_cosmos/verite-li-vy-v-to-chto-amerikancy-poddel
 https://zen.yandex.ru/media/deep_cosmos/pochemu-mesta-vysadki-na-lunu-ne-vidno-v-teleskop-5c5e95989e90b000addf0334  
 
 
+Роскосмос ТВ. Луна. Этапы покорения 1959-2017  
+https://www.youtube.com/watch?v=7XtVV4EcWEw
+
 ##### Тематическое моделирование
 - https://normalized2.github.io/moon/index.html#/model
 
