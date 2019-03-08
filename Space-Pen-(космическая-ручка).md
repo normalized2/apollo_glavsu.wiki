@@ -116,6 +116,7 @@ https://stepoverhorizon.livejournal.com/62797.html
 
 Лунофобия: космические ручки. (invisiblekincajou)  
 https://www.youtube.com/watch?v=-6QSv-NeEOs  
+Текст [здесь](https://www.dropbox.com/s/b10n1lkfi5wx7pj/Million%20Dollar%20Space%20Pen.pdf?dl=0)  
 
 NASA's Million Dollar Space Pen vs The Soviet Pencils  (Curious Droid)  
 https://www.youtube.com/watch?v=yJrzxrN9dF4  
