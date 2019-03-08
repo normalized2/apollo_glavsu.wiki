@@ -107,3 +107,16 @@ Although the stowage lists are very thorough as far as they go, the crews had so
 A Pentel marker pen carried by Gene Cernan on the Apollo 17 mission which he sold in 2006. This pen has no NASA part or serial number (although it does have a velcro patch) and does not appear in the stowage list for the mission.
 A red Keystone marker pen carried by Alan Bean on Apollo 12 which he sold at a Bonhams auction in 2015.
 A red marker pen must also have been carried on the Apollo 13 mission as annotations made on checklists by Jim Lovell during the mission itself are in red ink.
+
+#### ЖЖ обсуждение
+
+https://stepoverhorizon.livejournal.com/62797.html  
+
+#### Видео
+
+Лунофобия: космические ручки. (invisiblekincajou)  
+https://www.youtube.com/watch?v=-6QSv-NeEOs  
+
+NASA's Million Dollar Space Pen vs The Soviet Pencils  (Curious Droid)  
+https://www.youtube.com/watch?v=yJrzxrN9dF4  
+
