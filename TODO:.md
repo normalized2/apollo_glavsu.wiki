@@ -588,6 +588,42 @@ Liss [link](https://glav.su/forum/1/682/messages/5201763/#message5201763)
 Alexxey [link](https://glav.su/forum/1/682/messages/5202165/#message5202165)
 > В количестве призм напрямую сравнивать некорректно конечно. Хотя бы потому, что аполлоновские были куда меньших размеров. По общей площади луноходовские уступали аполлоновским, но сами призмы были эффективнее — согласно Кокурину аж впятеро (лунной ночью). Это достигалось за счёт посеребрения граней, что исключает поляризацию при отражении и сильно повышает общий коэффициент отражения. Цена за это — полная невозможность работы лунным днём, тогда как локация аполлоновских УО возможна почти в любое время лунных суток.
 
+[Liss](https://glav.su/forum/1/682/messages/5210742/#message5210742)
+
+https://ucsdnews.ucsd.edu/archive/newsrel/science/04-26SovietReflector.asp
+
+Уже тот факт, что в тексте говорится о "Луноходе-1", а иллюстрация показывает "Луноход-2", причем не реальное место его последней стоянки, а одно из промежуточных, должен был Вас насторожить. Но Вы увидели выделенную жирным фразу, отвечающую Вашему ошибочному пониманию процесса лазерной локации, и остальное Вас не интересовало.
+Я же пошел по ссылке в последней строке рассматриваемого текста ( https://ucsdnews.ucsd.edu/arch…lector.asp ) и обнаружил, что в первоисточнике, в этом самом пресс-релизе Университета Калифорнии в Сан-Диего от 26 апреля 2010 года, говорится совсем другое.
+Начинается он с истории вопроса: Том Мёрфи рассказывает, что его команда рутинно наблюдает отражатели A11, A14, A15, иногда – Л2, а вот Л1 найти уже было отчаялись.
+
+Цитата
+A team of physicists led by a professor at UC San Diego has pinpointed the location of a long lost light reflector left on the lunar surface by the Soviet Union nearly 40 years ago that many scientists had unsuccessfully searched for and never expected would be found.
+The French-built laser reflector was sent aboard the unmanned Luna 17 mission, which landed on the moon November 17, 1970, releasing a robotic rover that roamed the lunar surface and carried the missing laser reflector. The Soviet lander and its rover, called Lunokhod 1, were last heard from on September 14, 1971.
+“No one had seen the reflector since 1971,” said Tom Murphy, an associate professor of physics at UCSD. He heads a team of scientists engaged in a long-term effort to look for deviations of Einstein’s theory of general relativity by measuring the shape of the lunar orbit to within an accuracy of one millimeter, or about the thickness of a paperclip. This is accomplished by timing the reflections of pulses of laser light from reflectors left on the moon by Apollo astronauts and turning the timing measurement into a distance.
+“We routinely use the three hardy reflectors placed on the moon by the Apollo 11, 14 and 15 missions,” said Murphy, “and occasionally the Soviet-landed Lunokhod 2 reflector—though it does not work well enough to use when illuminated by sunlight. But we yearned to find Lunokhod 1.”
+
+Затем он объясняет, почему четыре отражателя лучше, чем три, и поясняет, что хотя пятый новой науки, в общем-то, не дает, но расположен очень удачно, и потому с его помощью удастся более точно определить положение центра Луны и получить данные о ее жидком ядре. (Я позволил себе пропустить этот фрагмент.) Далее рассказывается, что нахождение Л1 на снимке с LRO, информация о котором была опубликована 18 марта 2010 г., позволило успешно пронаблюдать его после почти 40-летнего перерыва, и сообщаются детали этих наблюдений.
+
+Цитата
+On April 22, his team sent pulses of laser light from the 3.5 meter telescope at the Apache Point Observatory in New Mexico, zeroing in on the target coordinates provided by the LRO images. Murphy, together with Russet McMillan of the Apache Point Observatory in Sunspot, NM, and UCSD physics graduate student Eric Michelsen found the long lost Lunokhod 1 reflector and pinpointed its distance from earth to within one centimeter. They then made a second observation less than 30 minutes later that allowed the team to triangulate the reflector’s latitude and longitude on the moon, in other words its exact spot on the moon, to within 10 meters—“not bad for a half-hour’s work,” said Murphy.  In the coming months, he estimates it will be possible to establish the reflector’s coordinates to better than one-centimeter precision.
+The return signal from the reflector was measured by Murphy’s team as a collection of individual particles, or photons, of laser light.
+“We quickly verified the signal to be real and found it to be surprisingly bright: at least five times brighter than the other Soviet reflector, on the Lunokhod 2 rover, to which we routinely send laser pulses,” Murphy said. “The best signal we’ve seen from Lunokhod 2 in several years of effort is 750 return photons, but we got about 2,000 photons from Lunokhod 1 on our first try. It’s got a lot to say after almost 40 years of silence.”
+
+Я даже не поленюсь перевести этот фрагмент полностью.
+
+Цитата
+22 апреля его команда отправила импульсы лазерного света с 3.5-метрового телескопа обсерватории Апаче-Пойнт в Нью-Мексико, наводясь на координаты цели, полученные из изображений LRO. Мёрфи вместе с Рассетом МакМилланом из обсерватории Апаче-Пойнт в Санспот, штат Нью-Мексико, и физик, студент-выпускник UCSD Эрик Майкелсен, нашли давно потерянный отражатель "Лунохода-1" и определили дистанцию от него до Земли с точностью до 1 см. Затем они сделали второе наблюдение менее чем через 30 минут, которое позволило команде триангулировать широту и долготу отражателя на Луне, иначе говоря, найти его точное положение на Луне, с точностью до 10 м метров – "не так плохо для получасовой работы", – сказал Мёрфи. В последующие месяцы, считает он, станет возможно определить координаты отражателя с точностью лучше 1 см. 
+Принятый сигнал от отражателя был измерен командой Мёрфи как коллекция отдельных частиц, или фотонов, лазерного света.
+"Мы быстро подтвердили, что сигнал реален, и нашли его удивительно ярким: по крайней мере в пять раз ярче, чем дает другой советский отражатель, на ровере "Луноход-2", к которому мы посылаем лазерные импульсы рутинным образом, – сказал Мёрфи. – Наилучший сигнал, который мы видели от "Лунохода-2" за несколько лет, составлял 750 вернувшихся фотонов, но мы получили около 2000 фотонов от "Лунохода-1" с первой попытки. Есть о чем поговорить после 40 лет молчания".
+
+Ну а теперь еще раз пройдемся по вопросам, на которые бракоделы-авторы русскоязычного текста не обратили внимания.
+- 1) Команда Мёрфи наводилась на "Луноход-1" по свежим, мартовским снимкам LRO. Признаете ли Вы, ДальнийВ, реальность этих снимков?
+- 2) Расстояние до него в первом же наблюдении было определено с точностью до 1 см. Как Вы считаете, ДальнийВ, с каким временным стробом принимались фотоны в этом наблюдении?
+- 3) Второе наблюдение через полчаса после первого позволило определить положение отражателя на лунной поверхности с точностью до 10 м. Знаете ли Вы, ДальнийВ, как была получена соответствующая оценка? (Вы можете не отвечать на этот вопрос, потому что я не знаю на него ответа, и не боюсь об этом сказать. А умеете ли Вы признать, что чего-то не знаете?)
+- 4) Мёрфи утверждает, что локация "Лунохода-2" его группой осуществлялась рутинно, то есть регулярно и без напряга. Согласны ли Вы, ДальнийВ, что, вопреки Вашей с Насенником вере, "Луноход-2" регулярно наблюдается?
+- 5) В источнике говорится о том, что 2000 фотонов от "Лунохода-1" было получено с первой попытки. Объясните, пожалуйста, ДальнийВ, почему отечественные бракоделы сочли это число откликом на один импульс? Сколько на самом деле лазерных импульсов дало около 2000 ответных фотонов?
+Вперед, коллега! Вы ведь не отрицаете реальность и работоспособность отражателя "Лунохода-1"? Поясните же, как в реальности его испрользуют.
+
 
 ### Индусы, Японцы, Китайцы
 
