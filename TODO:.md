@@ -570,6 +570,10 @@ https://glav.su/forum/1/682/messages/5215933/#message5215933
 
 http://forums.airbase.ru/2013/02/t58000_158--chelovek-na-lune-kakie-dokazatelstva-2.html#p2817309
 
+http://www.balancer.ru/g/p2817115
+
+https://awas1952.livejournal.com/2190672.html?thread=119503696#t119503696
+
 # Лазерная локация Луны
 
 Ю.Л. Кокурин "Лазерная  Локация Луны. 40 лет исследований", 2003  
