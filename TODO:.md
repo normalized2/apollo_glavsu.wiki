@@ -15,6 +15,10 @@ https://glav.su/forum/1/682/messages/4520689/#message4520689
 
 ### Испытания, тестирование, тренажеры
 
+https://www.youtube.com/watch?v=iRJmuYInKcA
+
+https://www.youtube.com/watch?v=_EFXZSeGh1M
+
 Фотогаллерея  "Подготовка к первой пилотируемой миссии на Луну. Как это было"  
 https://hi-news.ru/space/galereya-podgotovka-k-pervoj-pilotiruemoj-missii-na-lunu-kak-eto-bylo.html
 
