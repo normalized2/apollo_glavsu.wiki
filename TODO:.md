@@ -821,6 +821,8 @@ Use of the bag began with the insertion of germicidal pouch inside the collectio
 
 ###  Что использовалось после программы Аполлон
 
+#### штифтовые форсунки
+
 > Вики вот даже в Илона, нашего, Маска дерьмом метает: "На двигателе «Мерлин» используются штифтовые форсунки. Такой тип форсунок впервые был применен в программе «Аполлон» НАСА на двигателе посадочной ступени лунного модуля, который являлся одним из наиболее критических сегментов этой программы." laugh
 
 > https://ru.wikipedia.org/wiki/Мерлин_(ракетный_двигатель)  
@@ -835,6 +837,11 @@ Use of the bag began with the insertion of germicidal pouch inside the collectio
 Подробней   
 https://zelenyikot.livejournal.com/130118.html?thread=39068742#t39068742  
 https://glav.su/forum/2/101/messages/4897037/#message4897037  
+
+####  
+Fifty Years of Apollo Technologies in Your Life  
+https://www.youtube.com/watch?v=qsyTc4Su5vQ  
+
 
 #### Вырезки из газет о запуске
 
