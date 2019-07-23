@@ -98,6 +98,25 @@ https://www.nasa.gov/sites/default/files/thumbnails/image/s-ii_all_systems_stage
 
 ЗЫ Это к вопросу о том, что в головах особо одарённой части человечества никак не укладывается иллюзия о скудной программе испытаний узлов и систем Сатурн-5. Сразу сели и полетели... и так 10 раз. Ага.
 
+
+
+Камера
+Так аферисты ничего и не скрывают. Прямым текстом признаются, мол да, симулировали Солнце, симулировали нагло, и сверху и сбоку, как хотели.
+
+https://www.balancer.ru/cache/sites/ru/ra/radikal/c/c43/1907/0e/800x600/ac8ce9f4713e.gif  
+http://www.apolloproject.com/sp-4009/4-013.gif   
+http://www.apolloproject.com/sp-4009/asc-v4-04.htm   
+
+https://www.balancer.ru/cache/sites/ru/ra/radikal/d/d39/1907/d2/800x600/115a4dc0b612.jpg  
+
+Space Environment Simulation Laboratory   
+https://wikivividly.com/wiki/Space_Environment_Simulation_Laboratory  
+https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Apollo_Command_Service_Module_in_vacuum_chamber.jpg/600px-Apollo_Command_Service_Module_in_vacuum_chamber.jpg   
+
+https://wikivividly.com/wiki/Twenty-Five-Foot_Space_Simulator  
+
+
+
 <a href="Прыжки#Высокие-прыжки">Прыжки</a>
 
 ##### Тест грунта, сила трения  
