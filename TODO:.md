@@ -837,31 +837,6 @@ Fecal waste managment was more of a problem on a flight, as it could not be flus
 
 Use of the bag began with the insertion of germicidal pouch inside the collection bag. The protective wax paper was then removed, and the collection bag was firmly sealed against the buttocks. A finger thimble was built into the the side of the bag near the opening for correct positoning of the bag. After use, the bag was removed from tha body. Used toilet tissues wer also inserted into the bag, and the top opening was sealed by folding th seal lip in half against itself. The germicide pouch was then reptured by eternal pressure, and its 0.35-fliud ounce liquid cintent mixed with the faecal material to prevent build-up of gas during storage. The used and sealed bag was then stored in a waste product storage container.
 
-
-###  Что использовалось после программы Аполлон
-
-#### штифтовые форсунки
-
-> Вики вот даже в Илона, нашего, Маска дерьмом метает: "На двигателе «Мерлин» используются штифтовые форсунки. Такой тип форсунок впервые был применен в программе «Аполлон» НАСА на двигателе посадочной ступени лунного модуля, который являлся одним из наиболее критических сегментов этой программы." laugh
-
-> https://ru.wikipedia.org/wiki/Мерлин_(ракетный_двигатель)  
-Штифтовая форсунка — Википедия  
-
-> EprinterРоссия(2 года 4 месяца)(16:49:46 / 05-03-2018)
-> Согласен, очень замечательные форсунки. Гениальные, я бы сказал. Но и они были бессильны разогнать вторую ступень, не заправленную топливом.
-
-> ILPetrРоссия(1 год 5 месяцев)(18:16:36 / 05-03-2018)
-> Вы же интересовались "что из "разработанного", кроме ручки, использовалось в дальнейшем", я привел пример - а Вы вдруг не довольны... Или довольны? Что не только ручки, но и элементы конструкции ЖРД, костюмы водяного охлаждения, сублимационные холодильники, топливные элементы? Те же гермомолнии в скафандрах и срасательных термогидрокостюмах? Да та же застежка-липучка Велкро, которая сегодня массова как туалетная бумага, и та последышь лунной программы. laugh 
-
-Подробней   
-https://zelenyikot.livejournal.com/130118.html?thread=39068742#t39068742  
-https://glav.su/forum/2/101/messages/4897037/#message4897037  
-
-####  
-Fifty Years of Apollo Technologies in Your Life  
-https://www.youtube.com/watch?v=qsyTc4Su5vQ  
-
-
 #### Вырезки из газет о запуске
 
 [link](https://glav.su/forum/1/682/messages/5115267/#message5115267)  
@@ -875,3 +850,4 @@ https://glav.su/files/messages/2018/12/04/5115267_486ac5d22e17653f3a181173c6618c
 https://glav.su/files/messages/2018/12/04/5115267_15d2d67afb1b761a41f97f17bb4495d6.jpg  
 https://glav.su/files/messages/2018/12/04/5115267_b5ac0092180cdc4366644547e052f2dc.jpg  
 
+https://glav.su/forum/1/3216/messages/5342721/#message5342721
