@@ -664,7 +664,10 @@ Alexxey
 
 Про фотоаппараты на Луне (про Луноход)
 Перегрев:
-https://glav.su/forum/1/3216/messages/4715744/#message4715744
+https://glav.su/forum/1/3216/messages/4715744/#message4715744  
+Научно-технический отчет "Радиотехнический комплекс Луна-21 и Луноход-2".  
+http://russianspacesystems.ru/wp-content/uploads/2018/01/1973_Radiotekhnicheskiy_kompleks_Luna21_Lunokhod_2.pdf  (рисунок 1.7.)  
+
 
 Чехлы  на фотоаппаратах:  
 https://glav.su/forum/1/682/messages/5124514/#message5124514   
