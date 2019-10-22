@@ -116,6 +116,10 @@ https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Apollo_Command_Service
 https://wikivividly.com/wiki/Twenty-Five-Foot_Space_Simulator  
 
 
+Вероятность  
+посчитай вероятность успешных авиаперевозок. В воздухе одновременно находятся тысячи самолётов. Значит, каждый день должны происходить сотни аварий?
+
+
 
 <a href="Прыжки#Высокие-прыжки">Прыжки</a>
 
