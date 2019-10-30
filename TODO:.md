@@ -869,3 +869,13 @@ https://glav.su/files/messages/2018/12/04/5115267_15d2d67afb1b761a41f97f17bb4495
 https://glav.su/files/messages/2018/12/04/5115267_b5ac0092180cdc4366644547e052f2dc.jpg  
 
 https://glav.su/forum/1/3216/messages/5342721/#message5342721
+
+
+## Аполлон-13  сверхкритическое состояние
+
+vkbru  [link](https://glav.su/forum/1/682/messages/5431918/#message5431918)  
+в документации под сверхкритическим кислородом имеют в ввиду другое  
+> The term "supercritical" means that the oxygen is maintained at a temperature and pressure which assures that it is a homogeneous, single-phase fluid.  
+> Термин «сверхкритический» означает, что кислород поддерживается при температуре и давлении, которые гарантируют, что он является гомогенной однофазной средой  
+https://history.nasa.gov/afj/ap13fj/pdf/report-of-a13-review-board-19700615-19700076776.pdf Стр 115  
+По этому определению при любой температуре при давлении выше 50.4 Бар кислород «сверхкритический»  
