@@ -885,3 +885,12 @@ vkbru  [link](https://glav.su/forum/1/682/messages/5431918/#message5431918)
 > Термин «сверхкритический» означает, что кислород поддерживается при температуре и давлении, которые гарантируют, что он является гомогенной однофазной средой  
 https://history.nasa.gov/afj/ap13fj/pdf/report-of-a13-review-board-19700615-19700076776.pdf Стр 115  
 По этому определению при любой температуре при давлении выше 50.4 Бар кислород «сверхкритический»  
+
+
+### Chang'e 
+
+https://en.wikipedia.org/wiki/Third-party_evidence_for_Apollo_Moon_landings#Chang'e_2  
+China's second lunar probe, Chang'e 2, which was launched in 2010 is capable of capturing lunar surface images with a resolution of up to 1.3 metres. It claims to have spotted traces of the Apollo landings, though the relevant imagery has not been publicly identified.[4]
+
+http://www.china.org.cn/china/2012-02/06/content_24561343.htm  
+The scientists also spotted traces of the previous Apollo mission in the images, said Yan Jun, chief application scientist for China's lunar exploration project.﻿
