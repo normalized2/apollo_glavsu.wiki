@@ -756,6 +756,12 @@ T = 4√ (S/σ) = 4√ (57,1 / (0,122 х 5,67 х 10-8)) = 301 К или +28°С.
 Алексеев С.М., Уманский С.П. Высотные и космические скафандры 1973 г. (страница 225)  
 http://epizodsspace.airbase.ru/bibl/alekseev-s/vysotnye/01.html  
 
+
+Навскидку, о температурных условиях (не только про поверхность) и как защищалась аппаратура:  
+https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19720013192.pdf  
+
+https://www.lpi.usra.edu/lunar/ALSEP/pdf/ALSEP%20%2385-LunarSurfaceTemp_Apollo%2011%20Data.pdf  
+
 ### Перо и молоток
 
 Technik  
