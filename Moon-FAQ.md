@@ -52,3 +52,24 @@ https://zelenyikot.livejournal.com/123957.html?thread=36626741#t36626741
 - http://www.clavius.org/envsun.html
 
 См. также [[Ссылки]]
+
+
+
+#### Фотограмметрия
+
+Российский картограф Ирина Карачевцева в совместной работе с немецкими исследователями методом фотограмметрии обнаружила совпадение лунных панорам миссии «Аполлон-17» 1972 года с данными аппарата LRO   
+Haase I., Oberst J., Scholten F., Wählisch M., Gläser P., Karachevtseva I., Robinson M. S. Mapping the Apollo 17 landing site area based on Lunar Reconnaissance Orbiter Camera images and Apollo surface photography (англ.) // JOURNAL OF GEOPHYSICAL RESEARCH : научный журнал. — 2012. — Vol. 117. — P. 1—8. — doi:10.1029/2011JE003908.. «…As a result, we obtained the surface panoramic camera positions to within 50 cm. At the same time, the camera orientations, North azimuth angles and distances to nearby features of interest were also determined…».
+
+
+Аналогичную научную работу для массива фотографий "Аполлон-12" проделал эстонский исследователь В. Пустынский:
+Vladislav-Veniamin Pustynski,
+Cartography of the Apollo 12 landing site from photogrammetric analysis of surface imagery,
+Planetary and Space Science,
+Volume 195,
+2021,
+105133,
+ISSN 0032-0633,
+https://doi.org/10.1016/j.pss.2020.105133.
+
+Скачать работу Пустынского
+https://drive.google.com/file/d/1Dnvm_8h_IuBhm8jxV6BjRAKDf840XCpS/view
