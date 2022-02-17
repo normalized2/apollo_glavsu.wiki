@@ -576,6 +576,8 @@ https://vpk-news.ru/articles/29120
 https://youtu.be/Yr0aZ7m4QTE  
 (Использовали диспенсер)  
 
+How often is duct tape used during crewed space missions?  
+https://space.stackexchange.com/questions/38824/how-often-is-duct-tape-used-during-crewed-space-missions
 
 
 ###  Двигатели системы ориентации Служебного модуля без обтекателя, разве их не должно сдуть?
